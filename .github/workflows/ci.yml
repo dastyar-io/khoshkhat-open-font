@@ -46,7 +46,7 @@ jobs:
           curl -fsSL --retry 3 -o fs.tar.gz "https://github.com/fonttools/fontspector/releases/download/fontspector-v$VERSION/fontspector-$VERSION-x86_64-unknown-linux-gnu.tar.gz"
           echo "$SHA256  fs.tar.gz" | sha256sum -c
           mkdir "$RUNNER_TEMP/fs" && tar xzf fs.tar.gz -C "$RUNNER_TEMP/fs" --strip-components 1
-      - run: FONTSPECTOR="$RUNNER_TEMP/fs/fontspector" sh scripts/gf_qa.sh --skip-network
+      - run: FONTSPECTOR="$RUNNER_TEMP/fs/fontspector" sh scripts/gf_qa.sh --skip-network -x axes_match   # that check compares with the live catalogue
   site:
     name: Website
     runs-on: ubuntu-latest
