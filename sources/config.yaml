@@ -1,0 +1,10 @@
+# For gftools-builder: the variable font of the main family.
+# The complete release (static weights, dot-style families, colour font) is built by build.sh.
+sources:
+  - KhoshKhat.designspace
+axisOrder:
+  - wght
+familyName: KhoshKhat
+buildStatic: false
+buildOTF: false
+buildWebfont: false

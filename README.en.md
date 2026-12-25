@@ -75,6 +75,8 @@ Put the contents of `KhoshKhat-Web.zip` in your project:
 </style>
 ```
 
+See [how KhoshKhat was made](documentation/DESIGN.md): what differs from Google Sans, where the outlines come from, and how AI was used.
+
 ## Samples
 
 <img src="assets/images/samples.png" alt="KhoshKhat on a newspaper, road sign, tea tin, phone, ticket, book and exercise book" width="100%">

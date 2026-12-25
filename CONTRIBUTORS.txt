@@ -1,0 +1,7 @@
+# People who contributed to KhoshKhat. For copyright holders, see AUTHORS.txt.
+
+Alireza Eskandari (https://github.com/areeskandari): design direction, review, maintenance
+
+# Tools
+
+Claude, an AI assistant by Anthropic: wrote the scripts and documentation. See documentation/DESIGN.md

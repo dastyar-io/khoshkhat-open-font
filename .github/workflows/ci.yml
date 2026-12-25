@@ -33,6 +33,20 @@ jobs:
         run: python scripts/check_repo.py fonts "$RUNNER_TEMP/committed"
       - name: Generated artwork is up to date
         run: python scripts/make_assets.py && git diff --exit-code -- assets site/data
+  google-fonts:
+    name: Google Fonts checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install fontspector
+        env:
+          VERSION: 1.9.3
+          SHA256: 4e2c04c91ed9961786e038dca51ce793ab730596255807eeb13e8fa55ac3ca52
+        run: |
+          curl -fsSL --retry 3 -o fs.tar.gz "https://github.com/fonttools/fontspector/releases/download/fontspector-v$VERSION/fontspector-$VERSION-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$SHA256  fs.tar.gz" | sha256sum -c
+          mkdir "$RUNNER_TEMP/fs" && tar xzf fs.tar.gz -C "$RUNNER_TEMP/fs" --strip-components 1
+      - run: FONTSPECTOR="$RUNNER_TEMP/fs/fontspector" sh scripts/gf_qa.sh --skip-network
   site:
     name: Website
     runs-on: ubuntu-latest

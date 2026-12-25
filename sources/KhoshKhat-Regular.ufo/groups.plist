@@ -187,7 +187,10 @@
     <key>public.kern1.LAT_W</key>
     <array>
       <string>W</string>
+      <string>Wacute</string>
       <string>Wcircumflex</string>
+      <string>Wdieresis</string>
+      <string>Wgrave</string>
     </array>
     <key>public.kern1.LAT_X</key>
     <array>
@@ -199,6 +202,7 @@
       <string>Yacute</string>
       <string>Ycircumflex</string>
       <string>Ydieresis</string>
+      <string>Ygrave</string>
     </array>
     <key>public.kern1.LAT_Z</key>
     <array>
@@ -382,11 +386,15 @@
       <string>yacute</string>
       <string>ycircumflex</string>
       <string>ydieresis</string>
+      <string>ygrave</string>
     </array>
     <key>public.kern1.LAT_w</key>
     <array>
       <string>w</string>
+      <string>wacute</string>
       <string>wcircumflex</string>
+      <string>wdieresis</string>
+      <string>wgrave</string>
     </array>
     <key>public.kern1.LAT_x</key>
     <array>
@@ -514,11 +522,13 @@
     </array>
     <key>public.kern1.quoteleft</key>
     <array>
+      <string>commaturnedmod</string>
       <string>quotedblleft</string>
       <string>quoteleft</string>
     </array>
     <key>public.kern1.quoteright</key>
     <array>
+      <string>apostrophemod</string>
       <string>quotedblright</string>
       <string>quoteright</string>
     </array>
@@ -717,7 +727,10 @@
     <key>public.kern2.LAT_W</key>
     <array>
       <string>W</string>
+      <string>Wacute</string>
       <string>Wcircumflex</string>
+      <string>Wdieresis</string>
+      <string>Wgrave</string>
     </array>
     <key>public.kern2.LAT_X</key>
     <array>
@@ -729,6 +742,7 @@
       <string>Yacute</string>
       <string>Ycircumflex</string>
       <string>Ydieresis</string>
+      <string>Ygrave</string>
     </array>
     <key>public.kern2.LAT_Z</key>
     <array>
@@ -895,11 +909,15 @@
       <string>yacute</string>
       <string>ycircumflex</string>
       <string>ydieresis</string>
+      <string>ygrave</string>
     </array>
     <key>public.kern2.LAT_w</key>
     <array>
       <string>w</string>
+      <string>wacute</string>
       <string>wcircumflex</string>
+      <string>wdieresis</string>
+      <string>wgrave</string>
     </array>
     <key>public.kern2.LAT_x</key>
     <array>
@@ -1008,6 +1026,10 @@
       <string>guillemetright</string>
       <string>guilsinglright</string>
     </array>
+    <key>public.kern2.marks</key>
+    <array>
+      <string>trademark</string>
+    </array>
     <key>public.kern2.minute</key>
     <array>
       <string>minute</string>
@@ -1070,11 +1092,13 @@
     </array>
     <key>public.kern2.quoteleft</key>
     <array>
+      <string>commaturnedmod</string>
       <string>quotedblleft</string>
       <string>quoteleft</string>
     </array>
     <key>public.kern2.quoteright</key>
     <array>
+      <string>apostrophemod</string>
       <string>quotedblright</string>
       <string>quoteright</string>
     </array>

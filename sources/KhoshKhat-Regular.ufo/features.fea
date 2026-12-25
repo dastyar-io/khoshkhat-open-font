@@ -4622,6 +4622,21 @@ feature ss05 {
     featureNames { name "Circle bar dots"; };
     sub [dotabove-ar dotabove_threedotsupabove-ar dotbelow-ar dotbelow_threedotsdownbelow-ar dotcenter-ar dotcenter_threedotsdownbelow-ar fourdotsabove-ar fourdotsbelow-ar fourdotscenter-ar threedotsabove-ar threedotsdownabove-ar threedotsdownbelow-ar threedotsdowncenter-ar threedotshorizontalabove-ar threedotshorizontalbelow-ar threedotsupabove-ar threedotsupbelow-ar threedotsupcenter-ar twodotshorizontalabove-ar twodotshorizontalbelow-ar twodotshorizontalcenter-ar twodotsverticalabove-ar twodotsverticalbelow-ar twodotsverticalcenter-ar] by [dotabove-ar.circlebar dotabove_threedotsupabove-ar.circlebar dotbelow-ar.circlebar dotbelow_threedotsdownbelow-ar.circlebar dotcenter-ar.circlebar dotcenter_threedotsdownbelow-ar.circlebar fourdotsabove-ar.circlebar fourdotsbelow-ar.circlebar fourdotscenter-ar.circlebar threedotsabove-ar.circlebar threedotsdownabove-ar.circlebar threedotsdownbelow-ar.circlebar threedotsdowncenter-ar.circlebar threedotshorizontalabove-ar.circlebar threedotshorizontalbelow-ar.circlebar threedotsupabove-ar.circlebar threedotsupbelow-ar.circlebar threedotsupcenter-ar.circlebar twodotshorizontalabove-ar.circlebar twodotshorizontalbelow-ar.circlebar twodotshorizontalcenter-ar.circlebar twodotsverticalabove-ar.circlebar twodotsverticalbelow-ar.circlebar twodotsverticalcenter-ar.circlebar];
 } ss05;
+feature mark {
+    lookup dotted_circle_top { pos base dottedCircle <anchor 338 660> mark @MC_top_arabic; } dotted_circle_top;
+    lookup dotted_circle_bottom { pos base dottedCircle <anchor 356 0> mark @MC_bottom_arabic; } dotted_circle_bottom;
+    lookup dotted_circle_below { pos base dottedCircle <anchor 356 0> mark @MC_below_arabic; } dotted_circle_below;
+    lookup dotted_circle_waqf { pos base dottedCircle <anchor 338 700> mark @MC_waqf_arabic; } dotted_circle_waqf;
+} mark;
+@latin_top = [dieresiscomb dotaccentcomb gravecomb acutecomb hungarumlautcomb circumflexcomb caroncomb brevecomb ringcomb tildecomb macroncomb commaturnedabovecomb];
+feature ccmp {
+    lookup soft_dotted {
+        lookupflag UseMarkFilteringSet @latin_top;
+        sub [i j]' @latin_top by [idotless jdotless];
+        sub iogonek' @latin_top by idotless ogonekcomb;
+    } soft_dotted;
+} ccmp;
+
 feature kern {
     # Automatic Code
 } kern;

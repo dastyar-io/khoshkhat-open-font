@@ -1,6 +1,10 @@
-# Project authors, for copyright purposes.
+# This is the official list of project authors for copyright purposes.
+# This file is distinct from CONTRIBUTORS.txt.
 
 Dastyar (https://dastyar.io)
-Alireza Eskandari
+Alireza Eskandari (https://github.com/areeskandari)
+
+# KhoshKhat is a modified version of these projects, under the same licence:
+
 The Google Sans Project Authors (https://github.com/googlefonts/googlesans)
 The Google Sans Flex Project Authors (https://github.com/googlefonts/googlesans-flex)

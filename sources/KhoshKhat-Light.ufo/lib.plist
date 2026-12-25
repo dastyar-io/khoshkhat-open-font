@@ -115,12 +115,16 @@
       <string>Utilde</string>
       <string>V</string>
       <string>W</string>
+      <string>Wacute</string>
       <string>Wcircumflex</string>
+      <string>Wdieresis</string>
+      <string>Wgrave</string>
       <string>X</string>
       <string>Y</string>
       <string>Yacute</string>
       <string>Ycircumflex</string>
       <string>Ydieresis</string>
+      <string>Ygrave</string>
       <string>Z</string>
       <string>Zacute</string>
       <string>Zcaron</string>
@@ -237,12 +241,16 @@
       <string>utilde</string>
       <string>v</string>
       <string>w</string>
+      <string>wacute</string>
       <string>wcircumflex</string>
+      <string>wdieresis</string>
+      <string>wgrave</string>
       <string>x</string>
       <string>y</string>
       <string>yacute</string>
       <string>ycircumflex</string>
       <string>ydieresis</string>
+      <string>ygrave</string>
       <string>z</string>
       <string>zacute</string>
       <string>zcaron</string>
@@ -385,6 +393,7 @@
       <string>section</string>
       <string>copyright</string>
       <string>registered</string>
+      <string>trademark</string>
       <string>degree</string>
       <string>minute</string>
       <string>second</string>
@@ -408,12 +417,20 @@
       <string>commaaccentcomb</string>
       <string>cedillacomb</string>
       <string>ogonekcomb</string>
+      <string>macronbelowcomb</string>
       <string>dieresis</string>
+      <string>dotaccent</string>
       <string>grave</string>
       <string>acute</string>
+      <string>hungarumlaut</string>
+      <string>circumflex</string>
+      <string>caron</string>
+      <string>breve</string>
+      <string>ring</string>
       <string>tilde</string>
       <string>macron</string>
       <string>cedilla</string>
+      <string>ogonek</string>
       <string>dieresiscomb.cap</string>
       <string>dotaccentcomb.cap</string>
       <string>gravecomb.cap</string>
@@ -428,6 +445,7 @@
       <string>macroncomb.cap</string>
       <string>NULL</string>
       <string>sheqel</string>
+      <string>apostrophemod</string>
       <string>A-ring</string>
       <string>DCroat-bar</string>
       <string>Eth-bar</string>
@@ -455,6 +473,7 @@
       <string>zeropercent</string>
       <string>zerowidthjoiner</string>
       <string>zerowidthnonjoiner</string>
+      <string>dottedCircle</string>
       <string>mark-ar</string>
       <string>lefttorightmark</string>
       <string>righttoleftmark</string>
@@ -479,6 +498,7 @@
       <string>t-bar_one</string>
       <string>t-bar_three</string>
       <string>t-bar_two</string>
+      <string>commaturnedmod</string>
       <string>_beh.reh</string>
       <string>_connection.kaf2</string>
       <string>_connection.sad</string>
@@ -1624,7 +1644,13 @@
       <string>base</string>
       <key>W</key>
       <string>base</string>
+      <key>Wacute</key>
+      <string>base</string>
       <key>Wcircumflex</key>
+      <string>base</string>
+      <key>Wdieresis</key>
+      <string>base</string>
+      <key>Wgrave</key>
       <string>base</string>
       <key>X</key>
       <string>base</string>
@@ -1635,6 +1661,8 @@
       <key>Ycircumflex</key>
       <string>base</string>
       <key>Ydieresis</key>
+      <string>base</string>
+      <key>Ygrave</key>
       <string>base</string>
       <key>Z</key>
       <string>base</string>
@@ -1924,6 +1952,8 @@
       <string>mark</string>
       <key>dotcirclebelow-ar</key>
       <string>mark</string>
+      <key>dottedCircle</key>
+      <string>base</string>
       <key>doubleHafmadda-ar</key>
       <string>mark</string>
       <key>doubleMadda-ar</key>
@@ -2368,6 +2398,8 @@
       <string>base</string>
       <key>m</key>
       <string>base</string>
+      <key>macronbelowcomb</key>
+      <string>mark</string>
       <key>macroncomb</key>
       <string>mark</string>
       <key>macroncomb.cap</key>
@@ -3030,6 +3062,8 @@
       <string>mark</string>
       <key>w</key>
       <string>base</string>
+      <key>wacute</key>
+      <string>base</string>
       <key>waqfaabove-ar</key>
       <string>mark</string>
       <key>wasla-ar</key>
@@ -3053,6 +3087,10 @@
       <key>wawbelow-ar</key>
       <string>mark</string>
       <key>wcircumflex</key>
+      <string>base</string>
+      <key>wdieresis</key>
+      <string>base</string>
+      <key>wgrave</key>
       <string>base</string>
       <key>x</key>
       <string>base</string>
@@ -3091,6 +3129,8 @@
       <key>yehthin-ar.init</key>
       <string>base</string>
       <key>yehthin-ar.medi</key>
+      <string>base</string>
+      <key>ygrave</key>
       <string>base</string>
       <key>z</key>
       <string>base</string>
@@ -3137,6 +3177,8 @@
       <string>uni0162</string>
       <key>Tcommaaccent</key>
       <string>uni021A</string>
+      <key>apostrophemod</key>
+      <string>uni02BC</string>
       <key>asterism</key>
       <string>uni2042</string>
       <key>brevecomb</key>
@@ -3169,6 +3211,8 @@
       <string>uni0307</string>
       <key>dotaccentcomb.cap</key>
       <string>uni0307.cap</string>
+      <key>dottedCircle</key>
+      <string>uni25CC</string>
       <key>doublequestion</key>
       <string>uni2047</string>
       <key>emquad</key>
@@ -3239,6 +3283,8 @@
       <string>uni20BA</string>
       <key>lowasterisk</key>
       <string>uni204E</string>
+      <key>macronbelowcomb</key>
+      <string>uni0331</string>
       <key>macroncomb</key>
       <string>uni0304</string>
       <key>macroncomb.cap</key>

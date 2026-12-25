@@ -194,6 +194,8 @@
       <integer>-40</integer>
       <key>public.kern2.dash</key>
       <integer>-30</integer>
+      <key>public.kern2.marks</key>
+      <integer>-100</integer>
       <key>public.kern2.nine</key>
       <integer>-7</integer>
       <key>public.kern2.one</key>
@@ -618,6 +620,8 @@
       <integer>-90</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-30</integer>
+      <key>public.kern2.marks</key>
+      <integer>-70</integer>
       <key>public.kern2.nine</key>
       <integer>-30</integer>
       <key>public.kern2.one</key>
@@ -1046,6 +1050,8 @@
       <integer>-60</integer>
       <key>public.kern2.guillemotright</key>
       <integer>-50</integer>
+      <key>public.kern2.marks</key>
+      <integer>20</integer>
       <key>public.kern2.numbersign</key>
       <integer>-30</integer>
       <key>public.kern2.period</key>
@@ -1060,6 +1066,8 @@
       <integer>-50</integer>
       <key>public.kern2.underscore</key>
       <integer>-80</integer>
+      <key>trademark</key>
+      <integer>20</integer>
     </dict>
     <key>public.kern1.LAT_W</key>
     <dict>
@@ -1141,6 +1149,8 @@
       <integer>-30</integer>
       <key>public.kern2.guillemotright</key>
       <integer>-20</integer>
+      <key>public.kern2.marks</key>
+      <integer>20</integer>
       <key>public.kern2.numbersign</key>
       <integer>-20</integer>
       <key>public.kern2.period</key>
@@ -1443,6 +1453,8 @@
       <integer>30</integer>
       <key>public.kern2.bracketright</key>
       <integer>30</integer>
+      <key>public.kern2.marks</key>
+      <integer>20</integer>
       <key>public.kern2.period</key>
       <integer>-70</integer>
       <key>public.kern2.question</key>
@@ -1596,6 +1608,8 @@
       <integer>64</integer>
       <key>public.kern2.exclam</key>
       <integer>104</integer>
+      <key>public.kern2.marks</key>
+      <integer>40</integer>
       <key>public.kern2.one</key>
       <integer>110</integer>
       <key>public.kern2.period</key>

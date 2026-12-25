@@ -24,6 +24,10 @@ def smooth(f):
     p = newTable("prep"); p.program = Program(); p.program.fromAssembly(["PUSHW[]", "511", "SCANCTRL[]", "PUSHB[]", "4", "SCANTYPE[]"]); f["prep"] = p
     f["head"].flags |= 1 << 3
 
+def languages(f):
+    """Declare what the font is designed for (Persian first) and what it also covers."""
+    m = newTable("meta"); m.data = {"dlng": "fa-Arab, Latn", "slng": "Arab, Latn"}; f["meta"] = m
+
 def family(f, name):
     """Rename every record from KhoshKhat to e.g. KhoshKhat Bar."""
     for r in f["name"].names:
@@ -42,6 +46,7 @@ def bake(item):
             if "gvar" in f: f["gvar"].variations[b] = f["gvar"].variations[a]
     o = subset.Options(layout_features=["*"], name_IDs=["*"], name_languages=["*"], notdef_outline=True, glyph_names=True, hinting=True, recalc_bounds=False)
     o.layout_features = sorted({r.FeatureTag for t in ("GSUB", "GPOS") for r in f[t].table.FeatureList.FeatureRecord} - {"ss01", "ss02", "ss03", "ss04", "ss05"})
+    o.no_subset_tables += ["meta"]
     s = subset.Subsetter(o); s.populate(glyphs=[g for g in f.getGlyphOrder() if g not in alts], unicodes=list(f.getBestCmap())); s.subset(f)
     family(f, name)
     d = ROOT / "dot-styles" / name; vf = "fvar" in f
@@ -101,7 +106,7 @@ if __name__ == "__main__":
     buildStatTable(f, [dict(tag="wght", name="Weight", ordering=0, values=[
         dict(value=w, name=s, **({"flags": 2, "linkedValue": 700} if w == 400 else {})) for s, w in W.items()])], elidedFallbackName="Regular")
     f["name"].names = [r for r in f["name"].names if r.platformID != 1]
-    smooth(f); f.save(VF); f.flavor = "woff2"; f.save(ROOT / "webfonts" / "KhoshKhat[wght].woff2")
+    smooth(f); languages(f); f.save(VF); f.flavor = "woff2"; f.save(ROOT / "webfonts" / "KhoshKhat[wght].woff2")
     with ProcessPoolExecutor(6) as p:
         print("built", *p.map(make, W.items()))
         jobs = [(n, x) for n in STYLES for x in [VF, *sorted((ROOT / "ttf").glob("*.ttf"))]]

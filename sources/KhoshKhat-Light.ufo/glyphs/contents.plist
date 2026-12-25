@@ -248,8 +248,14 @@
     <string>V_.glif</string>
     <key>W</key>
     <string>W_.glif</string>
+    <key>Wacute</key>
+    <string>W_acute.glif</string>
     <key>Wcircumflex</key>
     <string>W_circumflex.glif</string>
+    <key>Wdieresis</key>
+    <string>W_dieresis.glif</string>
+    <key>Wgrave</key>
+    <string>W_grave.glif</string>
     <key>X</key>
     <string>X_.glif</string>
     <key>Y</key>
@@ -260,6 +266,8 @@
     <string>Y_circumflex.glif</string>
     <key>Ydieresis</key>
     <string>Y_dieresis.glif</string>
+    <key>Ygrave</key>
+    <string>Y_grave.glif</string>
     <key>Z</key>
     <string>Z_.glif</string>
     <key>Zacute</key>
@@ -434,6 +442,8 @@
     <string>annisfabove-ar.glif</string>
     <key>aogonek</key>
     <string>aogonek.glif</string>
+    <key>apostrophemod</key>
+    <string>apostrophemod.glif</string>
     <key>aring</key>
     <string>aring.glif</string>
     <key>arrubabove-ar</key>
@@ -526,6 +536,8 @@
     <string>bracketleft.glif</string>
     <key>bracketright</key>
     <string>bracketright.glif</string>
+    <key>breve</key>
+    <string>breve.glif</string>
     <key>brevecomb</key>
     <string>brevecomb.glif</string>
     <key>brevecomb.cap</key>
@@ -538,6 +550,8 @@
     <string>c.glif</string>
     <key>cacute</key>
     <string>cacute.glif</string>
+    <key>caron</key>
+    <string>caron.glif</string>
     <key>caroncomb</key>
     <string>caroncomb.glif</string>
     <key>caroncomb.alt</key>
@@ -562,6 +576,8 @@
     <string>cent.glif</string>
     <key>circlebelow-ar</key>
     <string>circlebelow-ar.glif</string>
+    <key>circumflex</key>
+    <string>circumflex.glif</string>
     <key>circumflexcomb</key>
     <string>circumflexcomb.glif</string>
     <key>circumflexcomb.cap</key>
@@ -580,6 +596,8 @@
     <string>commareversed.glif</string>
     <key>commaturnedabovecomb</key>
     <string>commaturnedabovecomb.glif</string>
+    <key>commaturnedmod</key>
+    <string>commaturnedmod.glif</string>
     <key>connection.l</key>
     <string>connection.l.glif</string>
     <key>connection.r</key>
@@ -714,6 +732,8 @@
     <string>dotabove_vabove-ar.glif</string>
     <key>dotabove_vinvertedabove-ar</key>
     <string>dotabove_vinvertedabove-ar.glif</string>
+    <key>dotaccent</key>
+    <string>dotaccent.glif</string>
     <key>dotaccentcomb</key>
     <string>dotaccentcomb.glif</string>
     <key>dotaccentcomb.cap</key>
@@ -772,6 +792,8 @@
     <string>dotcenter_threedotsdownbelow-ar.square.glif</string>
     <key>dotcirclebelow-ar</key>
     <string>dotcirclebelow-ar.glif</string>
+    <key>dottedCircle</key>
+    <string>dottedC_ircle.glif</string>
     <key>doubleHafmadda-ar</key>
     <string>doubleH_afmadda-ar.glif</string>
     <key>doubleMadda-ar</key>
@@ -1232,6 +1254,8 @@
     <string>horizontalbar.glif</string>
     <key>hryvnia</key>
     <string>hryvnia.glif</string>
+    <key>hungarumlaut</key>
+    <string>hungarumlaut.glif</string>
     <key>hungarumlautcomb</key>
     <string>hungarumlautcomb.glif</string>
     <key>hungarumlautcomb.cap</key>
@@ -1508,6 +1532,8 @@
     <string>m.glif</string>
     <key>macron</key>
     <string>macron.glif</string>
+    <key>macronbelowcomb</key>
+    <string>macronbelowcomb.glif</string>
     <key>macroncomb</key>
     <string>macroncomb.glif</string>
     <key>macroncomb.cap</key>
@@ -1660,6 +1686,8 @@
     <string>oe.glif</string>
     <key>oe-ar</key>
     <string>oe-ar.glif</string>
+    <key>ogonek</key>
+    <string>ogonek.glif</string>
     <key>ogonekcomb</key>
     <string>ogonekcomb.glif</string>
     <key>ograve</key>
@@ -1906,6 +1934,8 @@
     <string>righttoleftmark.glif</string>
     <key>righttoleftoverride</key>
     <string>righttoleftoverride.glif</string>
+    <key>ring</key>
+    <string>ring.glif</string>
     <key>ring-ar</key>
     <string>ring-ar.glif</string>
     <key>ringSymbol-ar</key>
@@ -2428,6 +2458,8 @@
     <string>tonetwodotsabove-ar.glif</string>
     <key>tonetwodotsbelow-ar</key>
     <string>tonetwodotsbelow-ar.glif</string>
+    <key>trademark</key>
+    <string>trademark.glif</string>
     <key>tteh-ar</key>
     <string>tteh-ar.glif</string>
     <key>ttehVabove-ar</key>
@@ -2612,6 +2644,8 @@
     <string>vinvertedcenter-ar.glif</string>
     <key>w</key>
     <string>w.glif</string>
+    <key>wacute</key>
+    <string>wacute.glif</string>
     <key>waqfaabove-ar</key>
     <string>waqfaabove-ar.glif</string>
     <key>wasla-ar</key>
@@ -2652,6 +2686,10 @@
     <string>wawring-ar.glif</string>
     <key>wcircumflex</key>
     <string>wcircumflex.glif</string>
+    <key>wdieresis</key>
+    <string>wdieresis.glif</string>
+    <key>wgrave</key>
+    <string>wgrave.glif</string>
     <key>won</key>
     <string>won.glif</string>
     <key>x</key>
@@ -2736,6 +2774,8 @@
     <string>yehthin-ar.medi.glif</string>
     <key>yen</key>
     <string>yen.glif</string>
+    <key>ygrave</key>
+    <string>ygrave.glif</string>
     <key>yu-ar</key>
     <string>yu-ar.glif</string>
     <key>z</key>

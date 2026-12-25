@@ -34,6 +34,7 @@ lerp = lambda a, b, t: a + (b - a) * t
 # ---------- glyph set: everything the Arabic features use + Latin ----------
 def latin(u):
     return (0x20 <= u <= 0x17F or u in (0x218, 0x219, 0x21A, 0x21B, 0x1E9E, 0x2212, 0xFEFF)
+            or 0x2C6 <= u <= 0x2DD or 0x1E80 <= u <= 0x1E85 or u in (0x2BB, 0x2BC, 0x331, 0x1EF2, 0x1EF3, 0x2122, 0x25CC)   # rest of GF Latin Core, dotted circle
             or 0x2000 <= u <= 0x206F or 0x20A0 <= u <= 0x20BF)
 def arabic(u):
     return any(a <= u <= b for a, b in ((0x600, 0x6FF), (0x750, 0x77F), (0x870, 0x8FF), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)))
@@ -289,6 +290,26 @@ def add_dot_styles(code):
         out.append(f'feature {ss} {{\n    featureNames {{ name "{label}"; }};\n    sub [{" ".join(DOTS)}] by [{" ".join(f"{n}.{k}" for n in DOTS)}];\n}} {ss};')
     return "\n".join(out)
 
+def extras(t):
+    """Marks on the dotted circle, and i/j that lose their dot under an accent."""
+    a, b = ({x.name: x for x in f["dottedCircle"].anchors} for f in fonts)
+    at = lambda n: f"<anchor {round(lerp(a[n].x, b[n].x, t))} {round(lerp(a[n].y, b[n].y, t))}>"
+    top = " ".join(n for n in order if R[n].unicodes and any(0x300 <= u <= 0x312 for u in R[n].unicodes))
+    marks = "".join(f"    lookup dotted_circle_{k} {{ pos base dottedCircle {at(k)} mark @MC_{k}_arabic; }} dotted_circle_{k};\n"
+                    for k in ("top", "bottom", "below", "waqf"))
+    return f"""
+feature mark {{
+{marks}}} mark;
+@latin_top = [{top}];
+feature ccmp {{
+    lookup soft_dotted {{
+        lookupflag UseMarkFilteringSet @latin_top;
+        sub [i j]' @latin_top by [idotless jdotless];
+        sub iogonek' @latin_top by idotless ogonekcomb;
+    }} soft_dotted;
+}} ccmp;
+"""
+
 def features(t, xl):
     cur, out = None, []
     for a, b in zip(feas[0].split("\n"), feas[1].split("\n")):
@@ -305,7 +326,7 @@ def features(t, xl):
             a = re.sub(NUM, lambda k: str(round(lerp(int(k[0]), int(next(nb)), t))), a)
         if a.rstrip().endswith(";"): cur = None
         out.append(a)
-    return ("languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n" + add_dot_styles("\n".join(out))
+    return ("languagesystem DFLT dflt;\nlanguagesystem latn dflt;\n" + add_dot_styles("\n".join(out)) + extras(t)
             + "\nfeature kern {\n    # Automatic Code\n} kern;\n")
 
 INFO = ("ascender descender capHeight xHeight unitsPerEm italicAngle openTypeHheaAscender openTypeHheaDescender openTypeHheaLineGap "
@@ -321,8 +342,8 @@ for style, t in MASTERS.items():
         if v is not None: setattr(f.info, k, v)
     i = f.info
     i.familyName, i.styleName, i.versionMajor, i.versionMinor = "KhoshKhat", style, *map(int, VERSION.split("."))
-    i.copyright = ("Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans). "
-                   "Copyright 2026 The KhoshKhat Project Authors.")
+    i.copyright = ("Copyright 2026 The KhoshKhat Project Authors (https://github.com/dastyar-io/khoshkhat-open-font). "
+                   "Copyright 2025 The Google Sans Project Authors (https://github.com/googlefonts/googlesans)")
     i.openTypeNameLicense = R.info.openTypeNameLicense
     i.openTypeNameLicenseURL = "https://openfontlicense.org"
     i.openTypeNameDesigner = "KhoshKhat Project Authors; Google Sans Project Authors"
@@ -345,6 +366,8 @@ for style, t in MASTERS.items():
             for a0 in gs[0].anchors:
                 a1 = next((a for a in gs[1].anchors if a.name == a0.name), None)
                 if a1: g.appendAnchor(dict(name=a0.name, x=round(lerp(a0.x, a1.x, t)), y=round(lerp(a0.y, a1.y, t))))
+            if n == "dottedCircle":     # the source has no place for an ogonek
+                g.appendAnchor(dict(name="ogonek", **next(dict(x=x.x, y=x.y) for x in g.anchors if x.name == "bottom")))
         for c in cs: g.appendContour(Contour([Point(round(x), round(y), ty, s) for x, y, ty, s in c]))
     for n in DOTS:
         for k in DOT_STYLES:
