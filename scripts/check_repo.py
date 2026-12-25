@@ -1,6 +1,7 @@
 """Checks for CI.
 
-check_repo.py fonts <dir>   fonts/ has the same tables as the fonts in <dir>
+check_repo.py fonts <dir>   fonts/ has the same tables as the fonts in <dir>. Overlap removal in the static
+                            fonts can round differently per processor, so there equal pictures are enough
 check_repo.py links         every local link in _site and the docs points to a file"""
 import re, sys
 from pathlib import Path
@@ -10,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def fonts(other):
     from fontTools.ttLib import TTFont
+    from finish import ink, same
     a, b, bad = ROOT / "fonts", Path(other), []
     names = {str(p.relative_to(d)) for d in (a, b) for p in d.rglob("*.ttf")}
     for n in sorted(names):
@@ -17,6 +19,8 @@ def fonts(other):
         x, y = TTFont(a / n), TTFont(b / n)
         tables = (set(x.keys()) | set(y.keys())) - {"GlyphOrder", "head"}      # head holds the build time
         d = sorted(t for t in tables if t not in x or t not in y or x.getTableData(t) != y.getTableData(t))
+        if d == ["glyf", "loca"] and "fvar" not in x and x.getGlyphOrder() == y.getGlyphOrder():
+            i, j = ink(x), ink(y); d = [f"glyph {g}" for g in i if not same(i[g], j[g])]
         if d: bad.append(f"{n}: {', '.join(d)}")
     print("\n".join(bad) or f"{len(names)} fonts match"); return bool(bad) or not names
 
