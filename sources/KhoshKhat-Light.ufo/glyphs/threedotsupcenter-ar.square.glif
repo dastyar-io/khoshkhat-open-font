@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsupcenter-ar.square" format="2">
+  <outline>
+    <contour>
+      <point x="107" y="-109" type="line"/>
+      <point x="194" y="-109" type="line"/>
+      <point x="194" y="-22" type="line"/>
+      <point x="107" y="-22" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1" y="-109" type="line"/>
+      <point x="86" y="-109" type="line"/>
+      <point x="86" y="-22" type="line"/>
+      <point x="-1" y="-22" type="line"/>
+    </contour>
+    <contour>
+      <point x="54" y="4" type="line"/>
+      <point x="141" y="4" type="line"/>
+      <point x="141" y="91" type="line"/>
+      <point x="54" y="91" type="line"/>
+    </contour>
+  </outline>
+</glyph>

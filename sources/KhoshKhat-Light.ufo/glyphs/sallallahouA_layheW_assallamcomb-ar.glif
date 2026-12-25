@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sallallahouAlayheWassallamcomb-ar" format="2">
+  <unicode hex="0610"/>
+  <outline>
+    <contour>
+      <point x="107" y="500" type="curve" smooth="yes"/>
+      <point x="193" y="500"/>
+      <point x="231" y="522"/>
+      <point x="231" y="575" type="curve" smooth="yes"/>
+      <point x="231" y="623"/>
+      <point x="200" y="650"/>
+      <point x="164" y="650" type="curve" smooth="yes"/>
+      <point x="102" y="650"/>
+      <point x="59" y="578"/>
+      <point x="41" y="549" type="curve"/>
+      <point x="60" y="530" type="line"/>
+      <point x="81" y="564"/>
+      <point x="118" y="609"/>
+      <point x="163" y="609" type="curve" smooth="yes"/>
+      <point x="185" y="609"/>
+      <point x="196" y="597"/>
+      <point x="196" y="577" type="curve" smooth="yes"/>
+      <point x="196" y="552"/>
+      <point x="178" y="541"/>
+      <point x="103" y="541" type="curve" smooth="yes"/>
+      <point x="51" y="541"/>
+      <point x="41" y="546"/>
+      <point x="39" y="564" type="curve"/>
+      <point x="4" y="570" type="line"/>
+      <point x="4" y="511"/>
+      <point x="50" y="500"/>
+    </contour>
+    <contour>
+      <point x="32" y="462" type="line"/>
+      <point x="39" y="506"/>
+      <point x="44" y="553"/>
+      <point x="34" y="606" type="curve"/>
+      <point x="0" y="603" type="line"/>
+      <point x="5" y="538"/>
+      <point x="9" y="514"/>
+      <point x="-1" y="466" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sahabove-ar" format="2">
+  <unicode hex="08CC"/>
+  <outline>
+    <contour>
+      <point x="38" y="1051" type="line"/>
+      <point x="68" y="1079" type="line"/>
+      <point x="115" y="1074"/>
+      <point x="198" y="1070"/>
+      <point x="234" y="1070" type="curve" smooth="yes"/>
+      <point x="379" y="1070"/>
+      <point x="447" y="1117"/>
+      <point x="447" y="1199" type="curve" smooth="yes"/>
+      <point x="447" y="1267"/>
+      <point x="405" y="1316"/>
+      <point x="333" y="1312" type="curve" smooth="yes"/>
+      <point x="280" y="1310"/>
+      <point x="228" y="1267"/>
+      <point x="167" y="1135" type="curve"/>
+      <point x="204" y="1116" type="line"/>
+      <point x="245" y="1198"/>
+      <point x="298" y="1236"/>
+      <point x="337" y="1236" type="curve" smooth="yes"/>
+      <point x="373" y="1238"/>
+      <point x="388" y="1226"/>
+      <point x="388" y="1199" type="curve" smooth="yes"/>
+      <point x="388" y="1170"/>
+      <point x="333" y="1145"/>
+      <point x="234" y="1145" type="curve" smooth="yes"/>
+      <point x="180" y="1145"/>
+      <point x="69" y="1152"/>
+      <point x="55" y="1157" type="curve"/>
+      <point x="0" y="1084" type="line"/>
+    </contour>
+  </outline>
+</glyph>

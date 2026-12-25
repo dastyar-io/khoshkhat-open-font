@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rounddotattachedabove-ar" format="2">
+  <outline>
+    <contour>
+      <point x="75" y="716" type="curve" smooth="yes"/>
+      <point x="115" y="716"/>
+      <point x="148" y="743"/>
+      <point x="148" y="791" type="curve" smooth="yes"/>
+      <point x="148" y="842"/>
+      <point x="116" y="880"/>
+      <point x="75" y="880" type="curve" smooth="yes"/>
+      <point x="31" y="880"/>
+      <point x="0" y="843"/>
+      <point x="0" y="791" type="curve" smooth="yes"/>
+      <point x="0" y="743"/>
+      <point x="33" y="716"/>
+    </contour>
+  </outline>
+</glyph>

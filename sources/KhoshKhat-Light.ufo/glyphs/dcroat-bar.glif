@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat-bar" format="2">
+  <advance width="592"/>
+  <outline>
+    <contour>
+      <point x="301" y="587" type="line"/>
+      <point x="595" y="587" type="line"/>
+      <point x="595" y="646" type="line"/>
+      <point x="301" y="646" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doubleMadda-ar" format="2">
+  <unicode hex="089E"/>
+  <outline>
+    <contour>
+      <point x="15" y="764" type="line"/>
+      <point x="67" y="837" type="line"/>
+      <point x="109" y="822"/>
+      <point x="142" y="815"/>
+      <point x="174" y="815" type="curve" smooth="yes"/>
+      <point x="205" y="815"/>
+      <point x="237" y="820"/>
+      <point x="280" y="834" type="curve"/>
+      <point x="270" y="852" type="line"/>
+      <point x="231" y="840"/>
+      <point x="201" y="835"/>
+      <point x="173" y="835" type="curve" smooth="yes"/>
+      <point x="145" y="835"/>
+      <point x="111" y="842"/>
+      <point x="60" y="862" type="curve"/>
+      <point x="0" y="777" type="line"/>
+    </contour>
+    <contour>
+      <point x="48" y="736" type="line"/>
+      <point x="84" y="772" type="line"/>
+      <point x="112" y="763"/>
+      <point x="139" y="758"/>
+      <point x="171" y="757" type="curve" smooth="yes"/>
+      <point x="208" y="757"/>
+      <point x="251" y="763"/>
+      <point x="306" y="784" type="curve"/>
+      <point x="289" y="817" type="line"/>
+      <point x="244" y="802"/>
+      <point x="211" y="795"/>
+      <point x="178" y="795" type="curve" smooth="yes"/>
+      <point x="147" y="795"/>
+      <point x="115" y="803"/>
+      <point x="73" y="817" type="curve"/>
+      <point x="28" y="753" type="line"/>
+    </contour>
+  </outline>
+</glyph>

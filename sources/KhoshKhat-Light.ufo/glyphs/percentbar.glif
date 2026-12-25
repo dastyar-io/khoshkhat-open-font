@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="percentbar" format="2">
+  <advance width="818"/>
+  <outline>
+    <contour>
+      <point x="204" y="2" type="line"/>
+      <point x="663" y="680" type="line"/>
+      <point x="614" y="714" type="line"/>
+      <point x="154" y="36" type="line"/>
+    </contour>
+  </outline>
+</glyph>

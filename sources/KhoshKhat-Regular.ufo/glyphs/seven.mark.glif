@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.mark" format="2">
+  <outline>
+    <component base="seven.tf" xOffset="21"/>
+  </outline>
+</glyph>

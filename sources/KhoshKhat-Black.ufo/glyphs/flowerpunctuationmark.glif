@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="flowerpunctuationmark" format="2">
+  <advance width="699"/>
+  <unicode hex="2055"/>
+  <outline>
+    <contour>
+      <point x="291" y="33" type="line"/>
+      <point x="408" y="33" type="line"/>
+      <point x="408" y="185" type="line"/>
+      <point x="514" y="77" type="line"/>
+      <point x="597" y="159" type="line"/>
+      <point x="489" y="267" type="line"/>
+      <point x="642" y="267" type="line"/>
+      <point x="642" y="383" type="line"/>
+      <point x="489" y="383" type="line"/>
+      <point x="597" y="491" type="line"/>
+      <point x="514" y="573" type="line"/>
+      <point x="408" y="465" type="line"/>
+      <point x="408" y="617" type="line"/>
+      <point x="291" y="617" type="line"/>
+      <point x="291" y="465" type="line"/>
+      <point x="183" y="573" type="line"/>
+      <point x="101" y="491" type="line"/>
+      <point x="209" y="383" type="line"/>
+      <point x="56" y="383" type="line"/>
+      <point x="56" y="267" type="line"/>
+      <point x="209" y="267" type="line"/>
+      <point x="101" y="159" type="line"/>
+      <point x="183" y="77" type="line"/>
+      <point x="291" y="185" type="line"/>
+    </contour>
+  </outline>
+</glyph>

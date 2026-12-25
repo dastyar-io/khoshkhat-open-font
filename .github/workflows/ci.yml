@@ -1,0 +1,42 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  committed:
+    name: Test committed fonts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python scripts/version.py check
+      - run: python scripts/test_fonts.py
+  rebuild:
+    name: Rebuild from sources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: cp -R fonts "$RUNNER_TEMP/committed"
+      - run: sh scripts/build.sh
+      - name: Committed fonts match the sources
+        run: python scripts/check_repo.py fonts "$RUNNER_TEMP/committed"
+      - name: Generated artwork is up to date
+        run: python scripts/make_assets.py && git diff --exit-code -- assets site/data
+  site:
+    name: Website
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_site.py
+      - run: python3 scripts/check_repo.py links

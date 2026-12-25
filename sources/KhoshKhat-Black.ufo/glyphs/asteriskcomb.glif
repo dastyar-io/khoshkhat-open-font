@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asteriskcomb" format="2">
+  <advance width="867"/>
+  <outline>
+    <contour>
+      <point x="362" y="366" type="line"/>
+      <point x="430" y="458" type="line"/>
+      <point x="438" y="458" type="line"/>
+      <point x="506" y="366" type="line"/>
+      <point x="589" y="426" type="line"/>
+      <point x="526" y="515" type="line"/>
+      <point x="529" y="525" type="line"/>
+      <point x="628" y="559" type="line"/>
+      <point x="592" y="658" type="line"/>
+      <point x="495" y="622" type="line"/>
+      <point x="487" y="627" type="line"/>
+      <point x="487" y="732" type="line"/>
+      <point x="382" y="732" type="line"/>
+      <point x="382" y="627" type="line"/>
+      <point x="373" y="622" type="line"/>
+      <point x="276" y="658" type="line"/>
+      <point x="241" y="559" type="line"/>
+      <point x="340" y="525" type="line"/>
+      <point x="343" y="515" type="line"/>
+      <point x="279" y="426" type="line"/>
+    </contour>
+  </outline>
+</glyph>

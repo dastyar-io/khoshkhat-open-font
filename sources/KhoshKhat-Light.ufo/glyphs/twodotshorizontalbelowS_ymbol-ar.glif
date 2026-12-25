@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotshorizontalbelowSymbol-ar" format="2">
+  <advance width="193"/>
+  <unicode hex="FBB5"/>
+  <outline>
+    <contour>
+      <point x="103" y="-187" type="line"/>
+      <point x="103" y="-194"/>
+      <point x="106" y="-199"/>
+      <point x="113" y="-200" type="curve"/>
+      <point x="178" y="-209" type="line"/>
+      <point x="185" y="-210"/>
+      <point x="191" y="-205"/>
+      <point x="191" y="-198" type="curve"/>
+      <point x="201" y="-130" type="line"/>
+      <point x="202" y="-122"/>
+      <point x="198" y="-117"/>
+      <point x="191" y="-116" type="curve"/>
+      <point x="126" y="-108" type="line"/>
+      <point x="119" y="-107"/>
+      <point x="114" y="-111"/>
+      <point x="113" y="-118" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-8" y="-187" type="line"/>
+      <point x="-9" y="-194"/>
+      <point x="-5" y="-199"/>
+      <point x="2" y="-200" type="curve"/>
+      <point x="67" y="-209" type="line"/>
+      <point x="74" y="-210"/>
+      <point x="79" y="-205"/>
+      <point x="80" y="-198" type="curve"/>
+      <point x="89" y="-130" type="line"/>
+      <point x="90" y="-122"/>
+      <point x="86" y="-117"/>
+      <point x="80" y="-116" type="curve"/>
+      <point x="14" y="-108" type="line"/>
+      <point x="8" y="-107"/>
+      <point x="2" y="-111"/>
+      <point x="1" y="-118" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

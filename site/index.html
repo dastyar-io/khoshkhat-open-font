@@ -1,0 +1,45 @@
+<!doctype html><html lang="fa" dir="rtl"><head>{{head}}
+<title>خوشخط، قلم متن‌باز فارسی و لاتین</title>
+<meta name="description" content="قلم فارسی و لاتین با ۷ وزن، فایل متغیر و ۶ شکل نقطه. رایگان و متن‌باز، با مجوز OFL.">
+<link rel="stylesheet" href="css/home.css"></head><body>{{nav}}
+<main id="main">
+<section class="hero">
+  <h1><span class="sr">خوشخط</span><svg id="hero" aria-hidden="true"></svg></h1>
+  <div class="hero-foot wrap">
+    <div><p class="lead" id="lead">بدون نقطه خوانده نمی‌شود.</p><p>خوشخط قلم فارسی و لاتین است، با ۷ وزن و ۶ شکل نقطه. رایگان و متن‌باز.</p></div>
+    <div class="hero-act"><div id="hs" aria-label="شکل نقطه"></div><div class="row"><button id="drop" type="button">نقطه‌ها را بریز</button><a class="btn fill" href="{{repo}}/releases/latest">دانلود قلم</a></div></div>
+  </div>
+</section>
+
+<section class="heavy" aria-labelledby="w"><div class="wrap"><h2 id="w">هفت وزن</h2></div>
+  <div class="scale" id="scale"></div></section>
+
+<section class="try wrap" aria-labelledby="t"><h2 id="t">اینجا بنویسید</h2>
+  <div class="tools"><div id="ts" aria-label="شکل نقطه"></div><div id="tc" aria-label="رنگ نقطه"></div>
+  <label>وزن <input type="range" id="tw" min="300" max="900" value="800"> <output id="two">۸۰۰</output></label>
+  <label>اندازه <input type="range" id="tz" min="20" max="200" value="104"> <output id="tzo">۱۰۴</output></label></div>
+  <div id="edit" contenteditable="true" role="textbox" aria-multiline="true" aria-label="متن آزمایشی" spellcheck="false">پژوهشگر چگونه خوشخط می‌نویسد؟</div>
+  <pre class="css" dir="ltr"><code id="css"></code></pre><button id="copy" type="button">کپی کد</button>
+</section>
+
+<section class="wall" aria-label="صفحه‌های دیگر">
+  <a class="p game" href="game.html"><span class="big" aria-hidden="true">ٮٮر</span><b>نقطه‌بازی</b><span>ببر است یا تیر یا پیر؟ نقطه‌ها را سر جایشان بگذارید.</span></a>
+  <a class="p meas" href="measure.html"><span class="big s3" aria-hidden="true">ا<i></i></span><b>نقطه‌سنج</b><span>خوشنویس‌ها حرف را با نقطه اندازه می‌گیرند. قد الف چند نقطه است؟</span></a>
+  <a class="p post" href="poster.html"><span class="big s4" aria-hidden="true">پیچ</span><b>پوسترساز</b><span>یک کلمه بنویسید و پوسترش را با فرمت SVG یا PNG بگیرید.</span></a>
+  <a class="p samp" href="samples.html"><span class="big s5" aria-hidden="true">چای</span><b>نمونه‌ها</b><span>قلم روی روزنامه، تابلوی جاده، بلیت و قوطی چای.</span></a>
+</section>
+
+<section class="use wrap" aria-labelledby="u"><h2 id="u">استفاده</h2><div class="cols">
+  <div><h3>روی کامپیوتر</h3><p>فایل زیپ را از صفحه‌ی انتشار بگیرید. پوشه‌ی <code>fonts/ttf</code> یا <code>fonts/variable</code> را نصب کنید، نه هر دو را.</p><p>در فیگما و نرم‌افزارهای Adobe شکل نقطه از بخش «Stylistic Sets» عوض می‌شود. برنامه‌ای که این بخش را ندارد، از خانواده‌ی جداگانه‌ی هر شکل استفاده کند.</p></div>
+  <div><h3>در وب</h3><pre dir="ltr"><code>&lt;link rel="stylesheet" href="fonts/khoshkhat.css"&gt;
+
+body   { font-family: "KhoshKhat", sans-serif; }
+.title { font-feature-settings: "ss03"; }</code></pre></div>
+  <div><h3>نقطه‌ی رنگی</h3><p>فایل <bdi lang="en">KhoshKhat Color</bdi> فقط نقطه‌ها را رنگ می‌کند. متن همان متن می‌ماند و می‌شود آن را انتخاب، کپی و جست‌وجو کرد.</p><pre dir="ltr"><code>@font-palette-values --blue {
+  font-family: "KhoshKhat Color";
+  override-colors: 0 #1f3fc4;
+}
+h1 { font-family: "KhoshKhat Color";
+     font-palette: --blue; }</code></pre></div>
+</div><p><a href="{{repo}}#readme">راهنمای کامل در گیت‌هاب</a></p></section>
+</main>{{foot}}<script type="module" src="js/home.js"></script></body></html>

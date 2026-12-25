@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fatha-ar" format="2">
+  <unicode hex="064E"/>
+  <outline>
+    <contour>
+      <point x="0" y="716" type="line"/>
+      <point x="201" y="760" type="line"/>
+      <point x="201" y="807" type="line"/>
+      <point x="0" y="763" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,42 @@
+name: Release
+# Push a tag such as v1.100 to publish. Run by hand to rehearse without publishing.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Build from sources
+        run: rm -rf fonts/ttf fonts/variable fonts/color fonts/dot-styles fonts/webfonts/*.woff2 && sh scripts/build.sh
+      - name: Tag, changelog, sources and fonts have one version
+        run: python scripts/version.py check ${{ github.ref_type == 'tag' && '"$GITHUB_REF_NAME"' || '' }}
+      - run: python scripts/test_fonts.py
+      - run: python scripts/package.py
+      - run: python scripts/version.py notes > release/NOTES.md
+      - uses: actions/upload-artifact@v7
+        with: {name: release, path: release/, if-no-files-found: error}
+  publish:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download the build
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh run download "$GITHUB_RUN_ID" --name release --dir release
+      - name: Publish
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd release && sha256sum --check SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" KhoshKhat.zip KhoshKhat-Web.zip SHA256SUMS.txt --verify-tag --title "KhoshKhat ${GITHUB_REF_NAME#v}" --notes-file NOTES.md

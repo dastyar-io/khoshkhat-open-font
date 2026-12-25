@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotabove_threedotsupabove-ar.diamond" format="2">
+  <outline>
+    <contour>
+      <point x="72" y="498" type="line"/>
+      <point x="132" y="558" type="line"/>
+      <point x="72" y="619" type="line"/>
+      <point x="11" y="558" type="line"/>
+    </contour>
+    <contour>
+      <point x="119" y="616" type="line"/>
+      <point x="179" y="677" type="line"/>
+      <point x="119" y="737" type="line"/>
+      <point x="58" y="677" type="line"/>
+    </contour>
+    <contour>
+      <point x="26" y="616" type="line"/>
+      <point x="87" y="677" type="line"/>
+      <point x="26" y="737" type="line"/>
+      <point x="-35" y="677" type="line"/>
+    </contour>
+    <contour>
+      <point x="73" y="707" type="line"/>
+      <point x="133" y="767" type="line"/>
+      <point x="73" y="828" type="line"/>
+      <point x="12" y="767" type="line"/>
+    </contour>
+  </outline>
+</glyph>

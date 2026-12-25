@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two-ar" format="2">
+  <advance width="481"/>
+  <unicode hex="0662"/>
+  <outline>
+    <contour>
+      <point x="111" y="0" type="curve"/>
+      <point x="236" y="0" type="line"/>
+      <point x="236" y="93"/>
+      <point x="223" y="176"/>
+      <point x="179" y="362" type="curve" smooth="yes"/>
+      <point x="152" y="468"/>
+      <point x="149" y="483"/>
+      <point x="149" y="498" type="curve" smooth="yes"/>
+      <point x="149" y="541"/>
+      <point x="187" y="566"/>
+      <point x="270" y="566" type="curve" smooth="yes"/>
+      <point x="312" y="566"/>
+      <point x="361" y="559"/>
+      <point x="402" y="549" type="curve"/>
+      <point x="445" y="683" type="line"/>
+      <point x="391" y="704"/>
+      <point x="329" y="719"/>
+      <point x="268" y="719" type="curve" smooth="yes"/>
+      <point x="131" y="719"/>
+      <point x="36" y="636"/>
+      <point x="36" y="502" type="curve" smooth="yes"/>
+      <point x="36" y="471"/>
+      <point x="41" y="440"/>
+      <point x="63" y="334" type="curve" smooth="yes"/>
+      <point x="101" y="151"/>
+      <point x="111" y="84"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotcenter-ar.square" format="2">
+  <outline>
+    <contour>
+      <point x="4" y="-47" type="line"/>
+      <point x="99" y="-47" type="line"/>
+      <point x="99" y="47" type="line"/>
+      <point x="4" y="47" type="line"/>
+    </contour>
+  </outline>
+</glyph>

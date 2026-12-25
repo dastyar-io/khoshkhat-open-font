@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kasrasmall-ar" format="2">
+  <unicode hex="061A"/>
+  <outline>
+    <contour>
+      <point x="0" y="-174" type="line"/>
+      <point x="155" y="-141" type="line"/>
+      <point x="155" y="-110" type="line"/>
+      <point x="0" y="-143" type="line"/>
+    </contour>
+  </outline>
+</glyph>

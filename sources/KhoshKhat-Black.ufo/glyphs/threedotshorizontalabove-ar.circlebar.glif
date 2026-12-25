@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotshorizontalabove-ar.circlebar" format="2">
+  <outline>
+    <contour>
+      <point x="-17" y="578" type="line"/>
+      <point x="-17" y="541"/>
+      <point x="13" y="510"/>
+      <point x="50" y="510" type="curve"/>
+      <point x="372" y="510" type="line"/>
+      <point x="409" y="510"/>
+      <point x="439" y="541"/>
+      <point x="439" y="578" type="curve"/>
+      <point x="439" y="578" type="line"/>
+      <point x="439" y="615"/>
+      <point x="409" y="645"/>
+      <point x="372" y="645" type="curve"/>
+      <point x="50" y="645" type="line"/>
+      <point x="13" y="645"/>
+      <point x="-17" y="615"/>
+      <point x="-17" y="578" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kasraattachedright-ar" format="2">
+  <outline>
+    <contour>
+      <point x="0" y="-192" type="line"/>
+      <point x="197" y="-149" type="line"/>
+      <point x="197" y="-110" type="line"/>
+      <point x="0" y="-153" type="line"/>
+    </contour>
+  </outline>
+</glyph>

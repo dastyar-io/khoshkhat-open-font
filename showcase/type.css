@@ -1,0 +1,7 @@
+:root{--ink:#14161c;--red:#d9231d;--paper:#fff;--soft:#6a6f7a;--line:#dcdfe5;--night:#14161c}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:KhoshKhat,sans-serif;color:var(--ink);background:var(--paper);font-weight:400}
+.d0{font-feature-settings:normal}.d1{font-feature-settings:"ss01"}.d2{font-feature-settings:"ss02"}.d3{font-feature-settings:"ss03"}.d4{font-feature-settings:"ss04"}.d5{font-feature-settings:"ss05"}
+/* red dots: the full word in red, its dotless skeleton in ink on top */
+.rd{position:relative;display:inline-block;color:var(--red);white-space:nowrap}
+.rd::after{content:attr(data-s);position:absolute;inset:0;color:var(--ink)}.dark .rd{color:#ff4a3d}.dark .rd::after{color:#fff}

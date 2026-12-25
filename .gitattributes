@@ -1,0 +1,8 @@
+*.ttf binary
+*.woff2 binary
+*.wasm binary
+*.pdf binary
+site/vendor/** linguist-vendored
+sources/** linguist-generated
+showcase/font.css linguist-generated
+site/data/** linguist-generated

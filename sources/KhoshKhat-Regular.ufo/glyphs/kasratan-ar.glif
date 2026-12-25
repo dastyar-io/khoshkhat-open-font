@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kasratan-ar" format="2">
+  <unicode hex="064D"/>
+  <outline>
+    <contour>
+      <point x="0" y="-297" type="line"/>
+      <point x="201" y="-253" type="line"/>
+      <point x="201" y="-206" type="line"/>
+      <point x="0" y="-250" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-201" type="line"/>
+      <point x="201" y="-157" type="line"/>
+      <point x="201" y="-110" type="line"/>
+      <point x="0" y="-154" type="line"/>
+    </contour>
+  </outline>
+</glyph>

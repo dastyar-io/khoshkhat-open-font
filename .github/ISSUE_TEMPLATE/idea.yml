@@ -1,0 +1,7 @@
+name: پیشنهاد / Idea
+description: نویسه، زبان، شکل نقطه یا کاربردی که جایش خالی است
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: {label: "چه چیزی لازم دارید و کجا به کار می‌آید؟ / What do you need, and where would you use it?"}
+    validations: {required: true}

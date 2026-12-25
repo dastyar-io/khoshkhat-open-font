@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightarrowheadabove-ar" format="2">
+  <unicode hex="08F8"/>
+  <outline>
+    <contour>
+      <point x="0" y="880" type="line"/>
+      <point x="148" y="811" type="line"/>
+      <point x="148" y="780" type="line"/>
+      <point x="0" y="716" type="line"/>
+      <point x="0" y="771" type="line"/>
+      <point x="119" y="806" type="line"/>
+      <point x="119" y="787" type="line"/>
+      <point x="0" y="825" type="line"/>
+    </contour>
+  </outline>
+</glyph>

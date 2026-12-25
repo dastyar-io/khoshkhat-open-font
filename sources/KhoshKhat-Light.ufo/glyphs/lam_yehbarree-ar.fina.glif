@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lam_yehbarree-ar.fina" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="680" y="0" type="curve"/>
+      <point x="680" y="78" type="line"/>
+      <point x="616" y="78"/>
+      <point x="559" y="100"/>
+      <point x="559" y="156" type="curve" smooth="yes"/>
+      <point x="559" y="688" type="line"/>
+      <point x="492" y="710" type="line"/>
+      <point x="492" y="156" type="line" smooth="yes"/>
+      <point x="492" y="57"/>
+      <point x="566" y="0"/>
+    </contour>
+    <contour>
+      <point x="693" y="-260" type="curve" smooth="yes"/>
+      <point x="908" y="-260"/>
+      <point x="1055" y="-254"/>
+      <point x="1197" y="-240" type="curve"/>
+      <point x="1197" y="-176" type="line"/>
+      <point x="1021" y="-180"/>
+      <point x="827" y="-182"/>
+      <point x="729" y="-182" type="curve" smooth="yes"/>
+      <point x="213" y="-182"/>
+      <point x="134" y="-145"/>
+      <point x="134" y="-114" type="curve" smooth="yes"/>
+      <point x="134" y="-87"/>
+      <point x="210" y="-54"/>
+      <point x="339" y="-16" type="curve" smooth="yes"/>
+      <point x="511" y="33"/>
+      <point x="541" y="36"/>
+      <point x="541" y="162" type="curve" smooth="yes"/>
+      <point x="541" y="165"/>
+      <point x="541" y="162"/>
+      <point x="541" y="164" type="curve"/>
+      <point x="492" y="170" type="line"/>
+      <point x="492" y="110"/>
+      <point x="507" y="117"/>
+      <point x="317" y="64" type="curve" smooth="yes"/>
+      <point x="65" y="-5"/>
+      <point x="64" y="-52"/>
+      <point x="64" y="-110" type="curve" smooth="yes"/>
+      <point x="64" y="-229"/>
+      <point x="177" y="-260"/>
+    </contour>
+    <contour>
+      <point x="680" y="0" type="line"/>
+      <point x="699" y="0"/>
+      <point x="702" y="15"/>
+      <point x="702" y="40" type="curve" smooth="yes"/>
+      <point x="702" y="64"/>
+      <point x="699" y="78"/>
+      <point x="680" y="78" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

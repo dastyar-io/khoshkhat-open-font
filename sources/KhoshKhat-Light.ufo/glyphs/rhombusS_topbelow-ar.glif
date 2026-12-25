@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhombusStopbelow-ar" format="2">
+  <unicode hex="06EA"/>
+  <outline>
+    <contour>
+      <point x="76" y="-259" type="line"/>
+      <point x="151" y="-183" type="line"/>
+      <point x="76" y="-110" type="line"/>
+      <point x="0" y="-183" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="-224" type="line"/>
+      <point x="35" y="-184" type="line"/>
+      <point x="76" y="-144" type="line"/>
+      <point x="116" y="-184" type="line"/>
+    </contour>
+  </outline>
+</glyph>

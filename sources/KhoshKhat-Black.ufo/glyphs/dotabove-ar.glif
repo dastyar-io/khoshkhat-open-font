@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotabove-ar" format="2">
+  <outline>
+    <contour>
+      <point x="-2" y="536" type="line"/>
+      <point x="-3" y="526"/>
+      <point x="3" y="518"/>
+      <point x="12" y="517" type="curve"/>
+      <point x="107" y="504" type="line"/>
+      <point x="117" y="503"/>
+      <point x="124" y="509"/>
+      <point x="126" y="520" type="curve"/>
+      <point x="139" y="619" type="line"/>
+      <point x="140" y="630"/>
+      <point x="135" y="637"/>
+      <point x="125" y="639" type="curve"/>
+      <point x="30" y="651" type="line"/>
+      <point x="20" y="652"/>
+      <point x="13" y="646"/>
+      <point x="11" y="636" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

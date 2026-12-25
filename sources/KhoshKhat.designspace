@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<designspace format="4.1">
+ <axes>
+  <axis tag="wght" name="Weight" minimum="300" maximum="900" default="400">
+   <map input="300" output="-350"/>
+   <map input="400" output="0"/>
+   <map input="500" output="494"/>
+   <map input="600" output="745"/>
+   <map input="700" output="1000"/>
+   <map input="800" output="1210"/>
+   <map input="900" output="1420"/>
+  </axis>
+ </axes>
+ <sources>
+  <source filename="KhoshKhat-Light.ufo" familyname="KhoshKhat" stylename="Light"><location><dimension name="Weight" xvalue="-350"/></location></source>
+  <source filename="KhoshKhat-Regular.ufo" familyname="KhoshKhat" stylename="Regular"><location><dimension name="Weight" xvalue="0"/></location></source>
+  <source filename="KhoshKhat-Black.ufo" familyname="KhoshKhat" stylename="Black"><location><dimension name="Weight" xvalue="1420"/></location></source>
+ </sources>
+ <instances>
+  <instance familyname="KhoshKhat" stylename="Light" postscriptfontname="KhoshKhat-Light" filename="../build/KhoshKhat-Light.ufo"><location><dimension name="Weight" uservalue="300"/></location></instance>
+  <instance familyname="KhoshKhat" stylename="Regular" postscriptfontname="KhoshKhat-Regular" filename="../build/KhoshKhat-Regular.ufo"><location><dimension name="Weight" uservalue="400"/></location></instance>
+  <instance familyname="KhoshKhat" stylename="Medium" postscriptfontname="KhoshKhat-Medium" filename="../build/KhoshKhat-Medium.ufo"><location><dimension name="Weight" uservalue="500"/></location></instance>
+  <instance familyname="KhoshKhat" stylename="SemiBold" postscriptfontname="KhoshKhat-SemiBold" filename="../build/KhoshKhat-SemiBold.ufo"><location><dimension name="Weight" uservalue="600"/></location></instance>
+  <instance familyname="KhoshKhat" stylename="Bold" postscriptfontname="KhoshKhat-Bold" filename="../build/KhoshKhat-Bold.ufo"><location><dimension name="Weight" uservalue="700"/></location></instance>
+  <instance familyname="KhoshKhat" stylename="ExtraBold" postscriptfontname="KhoshKhat-ExtraBold" filename="../build/KhoshKhat-ExtraBold.ufo"><location><dimension name="Weight" uservalue="800"/></location></instance>
+  <instance familyname="KhoshKhat" stylename="Black" postscriptfontname="KhoshKhat-Black" filename="../build/KhoshKhat-Black.ufo"><location><dimension name="Weight" uservalue="900"/></location></instance>
+ </instances>
+</designspace>

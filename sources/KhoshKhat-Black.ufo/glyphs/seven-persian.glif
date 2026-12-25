@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven-persian" format="2">
+  <advance width="670"/>
+  <unicode hex="06F7"/>
+  <outline>
+    <contour>
+      <point x="253" y="0" type="curve"/>
+      <point x="417" y="0" type="line"/>
+      <point x="473" y="215"/>
+      <point x="560" y="501"/>
+      <point x="639" y="710" type="curve"/>
+      <point x="499" y="726" type="line"/>
+      <point x="439" y="556"/>
+      <point x="372" y="293"/>
+      <point x="316" y="90" type="curve"/>
+      <point x="354" y="90" type="line"/>
+      <point x="298" y="293"/>
+      <point x="231" y="556"/>
+      <point x="171" y="726" type="curve"/>
+      <point x="31" y="710" type="line"/>
+      <point x="110" y="501"/>
+      <point x="197" y="215"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelow-ar.circle" format="2">
+  <outline>
+    <contour>
+      <point x="-1" y="-178" type="line"/>
+      <point x="-1" y="-216"/>
+      <point x="30" y="-248"/>
+      <point x="69" y="-248" type="curve"/>
+      <point x="69" y="-248" type="line"/>
+      <point x="107" y="-248"/>
+      <point x="138" y="-216"/>
+      <point x="138" y="-178" type="curve"/>
+      <point x="138" y="-178" type="line"/>
+      <point x="138" y="-139"/>
+      <point x="107" y="-108"/>
+      <point x="69" y="-108" type="curve"/>
+      <point x="69" y="-108" type="line"/>
+      <point x="30" y="-108"/>
+      <point x="-1" y="-139"/>
+      <point x="-1" y="-178" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

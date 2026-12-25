@@ -1,0 +1,15 @@
+name: مشکل در قلم / Font problem
+description: شکل، اتصال، فاصله یا نویسه‌ای که درست نیست
+labels: [bug]
+body:
+  - type: textarea
+    attributes: {label: "متنی که نوشتید / Text you typed", placeholder: "پژوهشگر"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "مشکل چیست؟ تصویر هم بگذارید. / What is wrong? Add a screenshot."}
+    validations: {required: true}
+  - type: input
+    attributes: {label: "برنامه یا مرورگر و سیستم‌عامل / App or browser, and OS"}
+    validations: {required: true}
+  - type: input
+    attributes: {label: "نام فایل قلم و نسخه / Font file and version", placeholder: "KhoshKhat-Bold.ttf, 1.000"}

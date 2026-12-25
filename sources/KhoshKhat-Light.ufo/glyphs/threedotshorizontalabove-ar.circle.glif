@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotshorizontalabove-ar.circle" format="2">
+  <outline>
+    <contour>
+      <point x="201" y="558" type="line"/>
+      <point x="201" y="532"/>
+      <point x="222" y="510"/>
+      <point x="249" y="510" type="curve"/>
+      <point x="249" y="510" type="line"/>
+      <point x="276" y="510"/>
+      <point x="297" y="532"/>
+      <point x="297" y="558" type="curve"/>
+      <point x="297" y="558" type="line"/>
+      <point x="297" y="585"/>
+      <point x="276" y="606"/>
+      <point x="249" y="606" type="curve"/>
+      <point x="249" y="606" type="line"/>
+      <point x="222" y="606"/>
+      <point x="201" y="585"/>
+      <point x="201" y="558" type="curve"/>
+    </contour>
+    <contour>
+      <point x="97" y="558" type="line"/>
+      <point x="97" y="532"/>
+      <point x="119" y="510"/>
+      <point x="146" y="510" type="curve"/>
+      <point x="146" y="510" type="line"/>
+      <point x="172" y="510"/>
+      <point x="194" y="532"/>
+      <point x="194" y="558" type="curve"/>
+      <point x="194" y="558" type="line"/>
+      <point x="194" y="585"/>
+      <point x="172" y="606"/>
+      <point x="146" y="606" type="curve"/>
+      <point x="146" y="606" type="line"/>
+      <point x="119" y="606"/>
+      <point x="97" y="585"/>
+      <point x="97" y="558" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-6" y="558" type="line"/>
+      <point x="-6" y="532"/>
+      <point x="15" y="510"/>
+      <point x="42" y="510" type="curve"/>
+      <point x="42" y="510" type="line"/>
+      <point x="69" y="510"/>
+      <point x="90" y="532"/>
+      <point x="90" y="558" type="curve"/>
+      <point x="90" y="558" type="line"/>
+      <point x="90" y="585"/>
+      <point x="69" y="606"/>
+      <point x="42" y="606" type="curve"/>
+      <point x="42" y="606" type="line"/>
+      <point x="15" y="606"/>
+      <point x="-6" y="585"/>
+      <point x="-6" y="558" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefbelow-ar" format="2">
+  <unicode hex="0656"/>
+  <outline>
+    <contour>
+      <point x="37" y="-365" type="line"/>
+      <point x="56" y="-334"/>
+      <point x="63" y="-295"/>
+      <point x="63" y="-254" type="curve" smooth="yes"/>
+      <point x="63" y="-208"/>
+      <point x="55" y="-158"/>
+      <point x="44" y="-110" type="curve"/>
+      <point x="0" y="-115" type="line"/>
+      <point x="17" y="-181"/>
+      <point x="27" y="-275"/>
+      <point x="27" y="-362" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

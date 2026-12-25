@@ -1,0 +1,27 @@
+<!doctype html><html lang="fa" dir="rtl"><head>{{head}}<title>نویسه‌ها، خوشخط</title><meta name="description" content="همه‌ی نویسه‌های قلم خوشخط. جست‌وجو کنید و با یک کلیک کپی کنید.">
+<style>
+.g{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:calc(var(--dot)*1.5);align-items:start;margin-top:var(--dot)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));border-top:1px solid var(--line);border-inline-start:1px solid var(--line)}
+#grid button{font-family:var(--color);height:92px;font-size:38px;font-weight:500;line-height:1;border:0;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);padding:0;content-visibility:auto;contain-intrinsic-size:76px 92px}
+#card{position:sticky;top:12px;background:var(--saffron);padding:20px 24px}#big{font-family:var(--color);font-size:200px;line-height:1.7;text-align:center;font-weight:700;height:340px}#card p{direction:ltr;text-align:left;font-size:16px;line-height:1.7}#card button{margin-top:12px;width:100%}
+.f{display:flex;flex-wrap:wrap;gap:14px 24px;margin-top:var(--dot);align-items:center}.f input{max-width:360px}
+@media(max-width:860px){.g{grid-template-columns:1fr}#card{order:-1;top:0;z-index:2;display:grid;grid-template-columns:110px 1fr;gap:0 16px;padding:10px 16px}#big{font-size:64px;height:110px;grid-row:span 2}#card button{margin:0}}
+</style></head><body>{{nav}}<main id="main" class="wrap page"><h1>نویسه‌ها</h1><p><span id="count"></span> نویسه‌ی فارسی، عربی و لاتین. روی هر کدام بزنید تا بزرگ شود.</p>
+<div class="f"><input type="search" id="q" placeholder="جست‌وجو با خود نویسه، نام یا کد" aria-label="جست‌وجوی نویسه"><div id="set" aria-label="دسته"></div><div id="sty" aria-label="شکل نقطه"></div></div>
+<div class="g"><div><div id="grid"></div><p id="none" hidden>نویسه‌ای با این مشخصات در قلم نیست.</p></div><aside id="card"><div id="big"></div><p id="name"></p><button id="cp" type="button">کپی</button></aside></div></main>{{foot}}
+<script type="module">
+import {$, fa, pick, stylePick, STYLES} from './js/ui.js';
+const all = await fetch('data/glyphs.json').then(r => r.json()), FA = new Set([...'ءآأؤئابپتثجچحخدذرزژسشصضطظعغفقکگلمنوهیۀة۰۱۲۳۴۵۶۷۸۹،؛؟٪٫٬«»﷼'].map(c => c.codePointAt(0)));
+const ar = c => (c >= 0x600 && c < 0x900) || (c >= 0xfb50 && c < 0xfe00) || c >= 0xfe70, show = c => /^M/.test(c) ? c : c, ch = c => String.fromCodePoint(c), hex = c => 'U+' + c.toString(16).toUpperCase().padStart(4, '0');
+const mark = n => /FATHA|KASRA|DAMMA|SHADDA|SUKUN|COMBINING|MADDAH ABOVE|HAMZA (ABOVE|BELOW)|SMALL HIGH|SMALL LOW/.test(n) && !/LETTER .* WITH|ISOLATED|LIGATURE/.test(n);
+const TEST = {fa: c => FA.has(c), ar, la: c => !ar(c), all: () => true}; let set = 'fa', now = 0x62e;
+$('#count').textContent = fa(all.length);
+const items = all.map(([c, n]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = (mark(n) ? '◌' : '') + ch(c); b.title = hex(c) + ' ' + n; b.onclick = () => open(c, n); return {c, n, b, find: `${ch(c)} ${n} ${hex(c)}`.toLowerCase()}; });
+$('#grid').append(...items.map(i => i.b));
+function open(c, n) { now = c; $('#big').textContent = (mark(n) ? 'ـ' : '') + ch(c); $('#name').textContent = `${hex(c)}  ${n}`; }
+function filter() { const q = $('#q').value.trim().toLowerCase(); let k = 0; for (const i of items) { const on = q ? i.find.includes(q) : TEST[set](i.c); i.b.hidden = !on; i.b.style.display = on ? '' : 'none'; k += on; } $('#none').hidden = k > 0; }
+pick($('#set'), [['fa', 'فارسی'], ['ar', 'همه‌ی خط عربی'], ['la', 'لاتین و نشانه‌ها'], ['all', 'همه']], set, v => { set = v; $('#q').value = ''; filter(); });
+stylePick($('#sty'), 'pen', s => { $('#grid').className = $('#big').className = 's' + STYLES.indexOf(s); });
+$('#q').oninput = filter; filter(); open(0x62e, all.find(x => x[0] === 0x62e)[1]);
+$('#cp').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText(ch(now)); b.textContent = 'کپی شد'; } catch { b.textContent = 'کپی نشد'; } setTimeout(() => b.textContent = 'کپی', 1400); };
+</script></body></html>

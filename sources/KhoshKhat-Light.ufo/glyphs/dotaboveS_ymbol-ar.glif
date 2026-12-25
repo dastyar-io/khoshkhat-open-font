@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaboveSymbol-ar" format="2">
+  <advance width="95"/>
+  <unicode hex="FBB2"/>
+  <outline>
+    <contour>
+      <point x="-1" y="530" type="line"/>
+      <point x="-2" y="522"/>
+      <point x="2" y="517"/>
+      <point x="9" y="516" type="curve"/>
+      <point x="74" y="508" type="line"/>
+      <point x="81" y="507"/>
+      <point x="86" y="511"/>
+      <point x="87" y="518" type="curve"/>
+      <point x="96" y="587" type="line"/>
+      <point x="97" y="594"/>
+      <point x="93" y="599"/>
+      <point x="86" y="600" type="curve"/>
+      <point x="21" y="609" type="line"/>
+      <point x="14" y="610"/>
+      <point x="9" y="605"/>
+      <point x="8" y="598" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

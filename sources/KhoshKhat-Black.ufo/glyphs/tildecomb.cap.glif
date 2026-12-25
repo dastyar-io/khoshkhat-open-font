@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.cap" format="2">
+  <anchor x="213" y="716" name="_top"/>
+  <anchor x="213" y="917" name="top"/>
+  <outline>
+    <component base="tilde" yOffset="165.68"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f-bar_two" format="2">
+  <advance width="352"/>
+  <anchor x="189" y="510" name="#entry"/>
+  <outline>
+    <contour>
+      <point x="184" y="445" type="line"/>
+      <point x="322" y="445" type="line"/>
+      <point x="322" y="510" type="line"/>
+      <point x="184" y="510" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotcenter_threedotsdownbelow-ar.square" format="2">
+  <outline>
+    <contour>
+      <point x="31" y="36" type="line"/>
+      <point x="126" y="36" type="line"/>
+      <point x="126" y="130" type="line"/>
+      <point x="31" y="130" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="-84" type="line"/>
+      <point x="171" y="-84" type="line"/>
+      <point x="171" y="10" type="line"/>
+      <point x="76" y="10" type="line"/>
+    </contour>
+    <contour>
+      <point x="-14" y="-84" type="line"/>
+      <point x="81" y="-84" type="line"/>
+      <point x="81" y="10" type="line"/>
+      <point x="-14" y="10" type="line"/>
+    </contour>
+    <contour>
+      <point x="32" y="-175" type="line"/>
+      <point x="127" y="-175" type="line"/>
+      <point x="127" y="-81" type="line"/>
+      <point x="32" y="-81" type="line"/>
+    </contour>
+  </outline>
+</glyph>

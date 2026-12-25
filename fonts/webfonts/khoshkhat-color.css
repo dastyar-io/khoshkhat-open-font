@@ -1,0 +1,17 @@
+/* KhoshKhat Color, SIL Open Font License 1.1
+   Letters use the text colour, dots use the palette. */
+@font-face {
+  font-family: "KhoshKhat Color";
+  src: url("KhoshKhatColor[wght].woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Change the dot colour: copy this rule, give it a new name and your colour */
+@font-palette-values --khoshkhat-blue {
+  font-family: "KhoshKhat Color";
+  override-colors: 0 #1f3fc4;
+}
+.khoshkhat-color      { font-family: "KhoshKhat Color", "KhoshKhat", sans-serif; }
+.khoshkhat-color-dark { font-family: "KhoshKhat Color", "KhoshKhat", sans-serif; font-palette: dark; }
+.khoshkhat-color-blue { font-family: "KhoshKhat Color", "KhoshKhat", sans-serif; font-palette: --khoshkhat-blue; }

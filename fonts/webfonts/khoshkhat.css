@@ -1,0 +1,14 @@
+/* KhoshKhat, SIL Open Font License 1.1 */
+@font-face {
+  font-family: "KhoshKhat";
+  src: url("KhoshKhat[wght].woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Dot styles: add one of these classes */
+.khoshkhat-bar       { font-feature-settings: "ss01"; }
+.khoshkhat-square    { font-feature-settings: "ss02"; }
+.khoshkhat-diamond   { font-feature-settings: "ss03"; }
+.khoshkhat-circle    { font-feature-settings: "ss04"; }
+.khoshkhat-circlebar { font-feature-settings: "ss05"; }

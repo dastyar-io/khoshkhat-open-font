@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five.mark" format="2">
+  <outline>
+    <component base="five.tf" xOffset="21"/>
+  </outline>
+</glyph>

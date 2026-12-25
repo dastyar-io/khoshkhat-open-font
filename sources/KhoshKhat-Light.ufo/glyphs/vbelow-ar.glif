@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vbelow-ar" format="2">
+  <outline>
+    <contour>
+      <point x="94" y="-230" type="line"/>
+      <point x="39" y="-110" type="line"/>
+      <point x="0" y="-110" type="line"/>
+      <point x="67" y="-259" type="line"/>
+      <point x="112" y="-259" type="line"/>
+      <point x="179" y="-110" type="line"/>
+      <point x="140" y="-110" type="line"/>
+      <point x="85" y="-230" type="line"/>
+    </contour>
+  </outline>
+</glyph>

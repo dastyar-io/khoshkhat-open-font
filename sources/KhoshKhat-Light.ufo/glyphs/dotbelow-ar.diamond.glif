@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelow-ar.diamond" format="2">
+  <outline>
+    <contour>
+      <point x="47" y="-219" type="line"/>
+      <point x="108" y="-158" type="line"/>
+      <point x="47" y="-98" type="line"/>
+      <point x="-13" y="-158" type="line"/>
+    </contour>
+  </outline>
+</glyph>

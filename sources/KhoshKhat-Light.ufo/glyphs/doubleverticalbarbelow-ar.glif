@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doubleverticalbarbelow-ar" format="2">
+  <outline>
+    <contour>
+      <point x="147" y="-357" type="line"/>
+      <point x="166" y="-327"/>
+      <point x="173" y="-288"/>
+      <point x="173" y="-248" type="curve" smooth="yes"/>
+      <point x="173" y="-204"/>
+      <point x="166" y="-156"/>
+      <point x="154" y="-109" type="curve"/>
+      <point x="118" y="-114" type="line"/>
+      <point x="134" y="-178"/>
+      <point x="143" y="-270"/>
+      <point x="143" y="-356" type="curve"/>
+    </contour>
+    <contour>
+      <point x="29" y="-357" type="line"/>
+      <point x="48" y="-327"/>
+      <point x="55" y="-288"/>
+      <point x="55" y="-248" type="curve" smooth="yes"/>
+      <point x="55" y="-204"/>
+      <point x="48" y="-156"/>
+      <point x="36" y="-109" type="curve"/>
+      <point x="0" y="-114" type="line"/>
+      <point x="16" y="-178"/>
+      <point x="25" y="-270"/>
+      <point x="25" y="-356" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

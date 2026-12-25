@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one-ar" format="2">
+  <advance width="372"/>
+  <unicode hex="0661"/>
+  <unicode hex="06F1"/>
+  <outline>
+    <contour>
+      <point x="168" y="0" type="curve"/>
+      <point x="238" y="0" type="line"/>
+      <point x="238" y="300"/>
+      <point x="200" y="541"/>
+      <point x="172" y="672" type="curve"/>
+      <point x="108" y="664" type="line"/>
+      <point x="144" y="485"/>
+      <point x="168" y="236"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one-ar.small" format="2">
+  <outline>
+    <contour>
+      <point x="223" y="0" type="curve"/>
+      <point x="304" y="0" type="line"/>
+      <point x="305" y="132"/>
+      <point x="300" y="309"/>
+      <point x="269" y="447" type="curve"/>
+      <point x="171" y="437" type="line"/>
+      <point x="204" y="320"/>
+      <point x="223" y="152"/>
+    </contour>
+  </outline>
+</glyph>

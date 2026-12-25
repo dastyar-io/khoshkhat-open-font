@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kashida-ar.init" format="2">
+  <advance width="355"/>
+  <outline>
+    <contour>
+      <point x="0" y="0" type="line"/>
+      <point x="314" y="0" type="line"/>
+      <point x="314" y="153" type="line"/>
+      <point x="0" y="153" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="0" type="curve"/>
+      <point x="0" y="153" type="line"/>
+      <point x="-15" y="153"/>
+      <point x="-20" y="122"/>
+      <point x="-20" y="78" type="curve" smooth="yes"/>
+      <point x="-20" y="34"/>
+      <point x="-15" y="0"/>
+    </contour>
+  </outline>
+</glyph>

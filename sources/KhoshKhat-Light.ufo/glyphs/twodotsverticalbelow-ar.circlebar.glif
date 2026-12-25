@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotsverticalbelow-ar.circlebar" format="2">
+  <outline>
+    <contour>
+      <point x="2" y="-157" type="line"/>
+      <point x="2" y="-183"/>
+      <point x="23" y="-204"/>
+      <point x="48" y="-204" type="curve"/>
+      <point x="48" y="-204" type="line"/>
+      <point x="74" y="-204"/>
+      <point x="95" y="-183"/>
+      <point x="95" y="-157" type="curve"/>
+      <point x="95" y="-157" type="line"/>
+      <point x="95" y="-132"/>
+      <point x="74" y="-111"/>
+      <point x="48" y="-111" type="curve"/>
+      <point x="48" y="-111" type="line"/>
+      <point x="23" y="-111"/>
+      <point x="2" y="-132"/>
+      <point x="2" y="-157" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2" y="-285" type="line"/>
+      <point x="2" y="-311"/>
+      <point x="23" y="-331"/>
+      <point x="48" y="-331" type="curve"/>
+      <point x="48" y="-331" type="line"/>
+      <point x="74" y="-331"/>
+      <point x="95" y="-311"/>
+      <point x="95" y="-285" type="curve"/>
+      <point x="95" y="-285" type="line"/>
+      <point x="95" y="-259"/>
+      <point x="74" y="-239"/>
+      <point x="48" y="-239" type="curve"/>
+      <point x="48" y="-239" type="line"/>
+      <point x="23" y="-239"/>
+      <point x="2" y="-259"/>
+      <point x="2" y="-285" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

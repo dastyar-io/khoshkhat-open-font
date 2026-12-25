@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsupabove-ar.circle" format="2">
+  <outline>
+    <contour>
+      <point x="147" y="578" type="line"/>
+      <point x="147" y="539"/>
+      <point x="179" y="508"/>
+      <point x="217" y="508" type="curve"/>
+      <point x="217" y="508" type="line"/>
+      <point x="256" y="508"/>
+      <point x="287" y="539"/>
+      <point x="287" y="578" type="curve"/>
+      <point x="287" y="578" type="line"/>
+      <point x="287" y="616"/>
+      <point x="256" y="648"/>
+      <point x="217" y="648" type="curve"/>
+      <point x="217" y="648" type="line"/>
+      <point x="179" y="648"/>
+      <point x="147" y="616"/>
+      <point x="147" y="578" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-8" y="578" type="line"/>
+      <point x="-8" y="539"/>
+      <point x="24" y="508"/>
+      <point x="62" y="508" type="curve"/>
+      <point x="62" y="508" type="line"/>
+      <point x="101" y="508"/>
+      <point x="132" y="539"/>
+      <point x="132" y="578" type="curve"/>
+      <point x="132" y="578" type="line"/>
+      <point x="132" y="616"/>
+      <point x="101" y="648"/>
+      <point x="62" y="648" type="curve"/>
+      <point x="62" y="648" type="line"/>
+      <point x="24" y="648"/>
+      <point x="-8" y="616"/>
+      <point x="-8" y="578" type="curve"/>
+    </contour>
+    <contour>
+      <point x="70" y="718" type="line"/>
+      <point x="70" y="680"/>
+      <point x="101" y="649"/>
+      <point x="140" y="649" type="curve"/>
+      <point x="140" y="649" type="line"/>
+      <point x="178" y="649"/>
+      <point x="209" y="680"/>
+      <point x="209" y="718" type="curve"/>
+      <point x="209" y="718" type="line"/>
+      <point x="209" y="757"/>
+      <point x="178" y="788"/>
+      <point x="140" y="788" type="curve"/>
+      <point x="140" y="788" type="line"/>
+      <point x="101" y="788"/>
+      <point x="70" y="757"/>
+      <point x="70" y="718" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

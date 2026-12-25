@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefLeftMiddleStroke-ar" format="2">
+  <advance width="258"/>
+  <unicode hex="0873"/>
+  <outline>
+    <contour>
+      <point x="-30" y="391" type="line"/>
+      <point x="167" y="433" type="line"/>
+      <point x="167" y="473" type="line"/>
+      <point x="-30" y="430" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="710" type="line"/>
+      <point x="96" y="0" type="line"/>
+      <point x="153" y="0" type="line"/>
+      <point x="160" y="29"/>
+      <point x="162" y="85"/>
+      <point x="162" y="189" type="curve" smooth="yes"/>
+      <point x="162" y="688" type="line"/>
+    </contour>
+  </outline>
+</glyph>

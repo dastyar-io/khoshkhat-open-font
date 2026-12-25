@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_connection.sad" format="2">
+  <advance width="212"/>
+  <outline>
+    <contour>
+      <point x="212" y="0" type="curve"/>
+      <point x="212" y="153" type="line"/>
+      <point x="158" y="153"/>
+      <point x="95" y="169"/>
+      <point x="60" y="193" type="curve"/>
+      <point x="0" y="72" type="line"/>
+      <point x="49" y="34"/>
+      <point x="124" y="0"/>
+    </contour>
+    <component base="connection.r" xOffset="162.0"/>
+  </outline>
+</glyph>

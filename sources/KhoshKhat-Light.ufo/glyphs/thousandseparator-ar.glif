@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thousandseparator-ar" format="2">
+  <advance width="292"/>
+  <unicode hex="066C"/>
+  <outline>
+    <contour>
+      <point x="115" y="262" type="line"/>
+      <point x="230" y="438" type="line"/>
+      <point x="189" y="465" type="line"/>
+      <point x="80" y="296" type="line" smooth="yes"/>
+      <point x="64" y="272"/>
+      <point x="47" y="247"/>
+      <point x="47" y="219" type="curve" smooth="yes"/>
+      <point x="47" y="183"/>
+      <point x="75" y="155"/>
+      <point x="112" y="155" type="curve"/>
+      <point x="161" y="243" type="line"/>
+      <point x="108" y="275" type="line"/>
+    </contour>
+  </outline>
+</glyph>

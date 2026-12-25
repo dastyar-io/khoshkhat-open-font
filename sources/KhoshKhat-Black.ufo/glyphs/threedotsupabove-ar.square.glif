@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsupabove-ar.square" format="2">
+  <outline>
+    <contour>
+      <point x="162" y="515" type="line"/>
+      <point x="288" y="515" type="line"/>
+      <point x="288" y="641" type="line"/>
+      <point x="162" y="641" type="line"/>
+    </contour>
+    <contour>
+      <point x="-8" y="515" type="line"/>
+      <point x="118" y="515" type="line"/>
+      <point x="118" y="641" type="line"/>
+      <point x="-8" y="641" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="670" type="line"/>
+      <point x="203" y="670" type="line"/>
+      <point x="203" y="796" type="line"/>
+      <point x="76" y="796" type="line"/>
+    </contour>
+  </outline>
+</glyph>

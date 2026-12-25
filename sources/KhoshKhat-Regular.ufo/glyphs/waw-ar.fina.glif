@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="waw-ar.fina" format="2">
+  <advance width="523"/>
+  <outline>
+    <contour>
+      <point x="179" y="-287" type="curve" smooth="yes"/>
+      <point x="329" y="-287"/>
+      <point x="472" y="-166"/>
+      <point x="472" y="81" type="curve" smooth="yes"/>
+      <point x="472" y="265"/>
+      <point x="395" y="363"/>
+      <point x="264" y="363" type="curve" smooth="yes"/>
+      <point x="124" y="363"/>
+      <point x="76" y="258"/>
+      <point x="76" y="159" type="curve" smooth="yes"/>
+      <point x="76" y="52"/>
+      <point x="142" y="0"/>
+      <point x="250" y="0" type="curve"/>
+      <point x="523" y="0" type="line"/>
+      <point x="523" y="93" type="line"/>
+      <point x="251" y="93" type="line"/>
+      <point x="168" y="93"/>
+      <point x="158" y="122"/>
+      <point x="158" y="163" type="curve" smooth="yes"/>
+      <point x="158" y="228"/>
+      <point x="195" y="270"/>
+      <point x="266" y="270" type="curve" smooth="yes"/>
+      <point x="351" y="270"/>
+      <point x="390" y="213"/>
+      <point x="390" y="82" type="curve" smooth="yes"/>
+      <point x="390" y="-129"/>
+      <point x="275" y="-194"/>
+      <point x="145" y="-194" type="curve" smooth="yes"/>
+      <point x="117" y="-194"/>
+      <point x="90" y="-190"/>
+      <point x="51" y="-183" type="curve"/>
+      <point x="30" y="-248" type="line"/>
+      <point x="73" y="-273"/>
+      <point x="128" y="-287"/>
+    </contour>
+    <contour>
+      <point x="523" y="0" type="line"/>
+      <point x="542" y="0"/>
+      <point x="545" y="19"/>
+      <point x="545" y="47" type="curve" smooth="yes"/>
+      <point x="545" y="76"/>
+      <point x="542" y="93"/>
+      <point x="523" y="93" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

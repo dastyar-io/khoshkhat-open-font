@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterism" format="2">
+  <advance width="849"/>
+  <unicode hex="2042"/>
+  <outline>
+    <component base="asteriskcomb" xOffset="-9.399999999999999"/>
+    <component base="asteriskcomb" xOffset="-242.05" yOffset="-402.0"/>
+    <component base="asteriskcomb" xOffset="223.95" yOffset="-402.0"/>
+  </outline>
+</glyph>

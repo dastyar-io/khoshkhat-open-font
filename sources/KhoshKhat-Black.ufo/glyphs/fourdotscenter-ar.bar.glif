@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourdotscenter-ar.bar" format="2">
+  <outline>
+    <contour>
+      <point x="-4" y="-162" type="line"/>
+      <point x="283" y="-162" type="line"/>
+      <point x="283" y="-47" type="line"/>
+      <point x="-4" y="-47" type="line"/>
+    </contour>
+    <contour>
+      <point x="-4" y="14" type="line"/>
+      <point x="283" y="14" type="line"/>
+      <point x="283" y="129" type="line"/>
+      <point x="-4" y="129" type="line"/>
+    </contour>
+  </outline>
+</glyph>

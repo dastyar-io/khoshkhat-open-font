@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotshorizontalabove-ar.square" format="2">
+  <outline>
+    <contour>
+      <point x="107" y="515" type="line"/>
+      <point x="194" y="515" type="line"/>
+      <point x="194" y="602" type="line"/>
+      <point x="107" y="602" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1" y="515" type="line"/>
+      <point x="86" y="515" type="line"/>
+      <point x="86" y="602" type="line"/>
+      <point x="-1" y="602" type="line"/>
+    </contour>
+  </outline>
+</glyph>

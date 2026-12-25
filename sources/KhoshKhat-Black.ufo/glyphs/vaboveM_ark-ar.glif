@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vaboveMark-ar" format="2">
+  <unicode hex="065A"/>
+  <outline>
+    <contour>
+      <point x="112" y="761" type="line"/>
+      <point x="69" y="890" type="line"/>
+      <point x="0" y="890" type="line"/>
+      <point x="72" y="716" type="line"/>
+      <point x="141" y="716" type="line"/>
+      <point x="213" y="890" type="line"/>
+      <point x="144" y="890" type="line"/>
+      <point x="101" y="761" type="line"/>
+    </contour>
+  </outline>
+</glyph>

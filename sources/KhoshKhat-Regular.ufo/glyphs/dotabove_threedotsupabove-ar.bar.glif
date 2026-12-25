@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotabove_threedotsupabove-ar.bar" format="2">
+  <outline>
+    <contour>
+      <point x="30" y="519" type="line"/>
+      <point x="127" y="519" type="line"/>
+      <point x="127" y="605" type="line"/>
+      <point x="30" y="605" type="line"/>
+    </contour>
+    <contour>
+      <point x="-13" y="643" type="line"/>
+      <point x="170" y="643" type="line"/>
+      <point x="170" y="729" type="line"/>
+      <point x="-13" y="729" type="line"/>
+    </contour>
+    <contour>
+      <point x="31" y="736" type="line"/>
+      <point x="128" y="736" type="line"/>
+      <point x="128" y="822" type="line"/>
+      <point x="31" y="822" type="line"/>
+    </contour>
+  </outline>
+</glyph>

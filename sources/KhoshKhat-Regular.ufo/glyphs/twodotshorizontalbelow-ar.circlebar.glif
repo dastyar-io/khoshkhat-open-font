@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotshorizontalbelow-ar.circlebar" format="2">
+  <outline>
+    <contour>
+      <point x="-4" y="-162" type="line"/>
+      <point x="-4" y="-190"/>
+      <point x="18" y="-212"/>
+      <point x="46" y="-212" type="curve"/>
+      <point x="164" y="-212" type="line"/>
+      <point x="192" y="-212"/>
+      <point x="214" y="-190"/>
+      <point x="214" y="-162" type="curve"/>
+      <point x="214" y="-162" type="line"/>
+      <point x="214" y="-134"/>
+      <point x="192" y="-112"/>
+      <point x="164" y="-112" type="curve"/>
+      <point x="46" y="-112" type="line"/>
+      <point x="18" y="-112"/>
+      <point x="-4" y="-134"/>
+      <point x="-4" y="-162" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

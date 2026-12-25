@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsdownbelow-ar.circle" format="2">
+  <outline>
+    <contour>
+      <point x="109" y="-162" type="line"/>
+      <point x="109" y="-191"/>
+      <point x="133" y="-215"/>
+      <point x="162" y="-215" type="curve"/>
+      <point x="162" y="-215" type="line"/>
+      <point x="191" y="-215"/>
+      <point x="214" y="-191"/>
+      <point x="214" y="-162" type="curve"/>
+      <point x="214" y="-162" type="line"/>
+      <point x="214" y="-133"/>
+      <point x="191" y="-109"/>
+      <point x="162" y="-109" type="curve"/>
+      <point x="162" y="-109" type="line"/>
+      <point x="133" y="-109"/>
+      <point x="109" y="-133"/>
+      <point x="109" y="-162" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-4" y="-162" type="line"/>
+      <point x="-4" y="-191"/>
+      <point x="19" y="-215"/>
+      <point x="48" y="-215" type="curve"/>
+      <point x="48" y="-215" type="line"/>
+      <point x="77" y="-215"/>
+      <point x="101" y="-191"/>
+      <point x="101" y="-162" type="curve"/>
+      <point x="101" y="-162" type="line"/>
+      <point x="101" y="-133"/>
+      <point x="77" y="-109"/>
+      <point x="48" y="-109" type="curve"/>
+      <point x="48" y="-109" type="line"/>
+      <point x="19" y="-109"/>
+      <point x="-4" y="-133"/>
+      <point x="-4" y="-162" type="curve"/>
+    </contour>
+    <contour>
+      <point x="53" y="-272" type="line"/>
+      <point x="53" y="-301"/>
+      <point x="77" y="-325"/>
+      <point x="106" y="-325" type="curve"/>
+      <point x="106" y="-325" type="line"/>
+      <point x="135" y="-325"/>
+      <point x="158" y="-301"/>
+      <point x="158" y="-272" type="curve"/>
+      <point x="158" y="-272" type="line"/>
+      <point x="158" y="-243"/>
+      <point x="135" y="-220"/>
+      <point x="106" y="-220" type="curve"/>
+      <point x="106" y="-220" type="line"/>
+      <point x="77" y="-220"/>
+      <point x="53" y="-243"/>
+      <point x="53" y="-272" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

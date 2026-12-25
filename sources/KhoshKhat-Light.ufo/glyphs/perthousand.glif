@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthousand" format="2">
+  <advance width="1086"/>
+  <unicode hex="2030"/>
+  <outline>
+    <component base="zeropercent"/>
+    <component base="zeropercent" xOffset="402.4" yOffset="-406.0"/>
+    <component base="percentbar" xOffset="-15.049999999999999"/>
+    <component base="zeropercent" xOffset="670.55" yOffset="-406.0"/>
+  </outline>
+</glyph>

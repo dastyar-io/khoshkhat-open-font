@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="strokeleft-ar" format="2">
+  <outline>
+    <contour>
+      <point x="0" y="434" type="line"/>
+      <point x="197" y="476" type="line"/>
+      <point x="197" y="516" type="line"/>
+      <point x="0" y="473" type="line"/>
+    </contour>
+  </outline>
+</glyph>

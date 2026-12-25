@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raisedrounddot-ar" format="2">
+  <advance width="231"/>
+  <unicode hex="0888"/>
+  <outline>
+    <contour>
+      <point x="115" y="308" type="curve" smooth="yes"/>
+      <point x="165" y="308"/>
+      <point x="190" y="331"/>
+      <point x="190" y="375" type="curve" smooth="yes"/>
+      <point x="190" y="428"/>
+      <point x="160" y="461"/>
+      <point x="115" y="461" type="curve" smooth="yes"/>
+      <point x="72" y="461"/>
+      <point x="42" y="426"/>
+      <point x="42" y="375" type="curve" smooth="yes"/>
+      <point x="42" y="333"/>
+      <point x="67" y="308"/>
+    </contour>
+  </outline>
+</glyph>

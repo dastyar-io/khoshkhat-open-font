@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dateseparator-ar" format="2">
+  <advance width="394"/>
+  <unicode hex="060D"/>
+  <outline>
+    <contour>
+      <point x="3" y="-240" type="line"/>
+      <point x="73" y="-240" type="line"/>
+      <point x="391" y="180" type="line"/>
+      <point x="318" y="180" type="line"/>
+    </contour>
+  </outline>
+</glyph>

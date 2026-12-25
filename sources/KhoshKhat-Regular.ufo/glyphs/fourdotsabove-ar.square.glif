@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourdotsabove-ar.square" format="2">
+  <outline>
+    <contour>
+      <point x="118" y="515" type="line"/>
+      <point x="212" y="515" type="line"/>
+      <point x="212" y="609" type="line"/>
+      <point x="118" y="609" type="line"/>
+    </contour>
+    <contour>
+      <point x="-2" y="515" type="line"/>
+      <point x="92" y="515" type="line"/>
+      <point x="92" y="609" type="line"/>
+      <point x="-2" y="609" type="line"/>
+    </contour>
+    <contour>
+      <point x="118" y="648" type="line"/>
+      <point x="212" y="648" type="line"/>
+      <point x="212" y="743" type="line"/>
+      <point x="118" y="743" type="line"/>
+    </contour>
+    <contour>
+      <point x="-2" y="648" type="line"/>
+      <point x="92" y="648" type="line"/>
+      <point x="92" y="743" type="line"/>
+      <point x="-2" y="743" type="line"/>
+    </contour>
+  </outline>
+</glyph>

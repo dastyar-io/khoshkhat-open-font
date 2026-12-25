@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotshorizontalabove-ar.diamond" format="2">
+  <outline>
+    <contour>
+      <point x="294" y="496" type="line"/>
+      <point x="360" y="562" type="line"/>
+      <point x="294" y="628" type="line"/>
+      <point x="228" y="562" type="line"/>
+    </contour>
+    <contour>
+      <point x="158" y="496" type="line"/>
+      <point x="224" y="562" type="line"/>
+      <point x="158" y="628" type="line"/>
+      <point x="93" y="562" type="line"/>
+    </contour>
+    <contour>
+      <point x="23" y="496" type="line"/>
+      <point x="89" y="562" type="line"/>
+      <point x="23" y="628" type="line"/>
+      <point x="-43" y="562" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lam-ar.fina" format="2">
+  <advance width="762"/>
+  <outline>
+    <contour>
+      <point x="762" y="0" type="curve"/>
+      <point x="762" y="93" type="line"/>
+      <point x="686" y="93"/>
+      <point x="658" y="123"/>
+      <point x="658" y="210" type="curve"/>
+      <point x="575" y="210" type="line"/>
+      <point x="575" y="74"/>
+      <point x="634" y="0"/>
+    </contour>
+    <contour>
+      <point x="580" y="56" type="line" smooth="yes"/>
+      <point x="580" y="-110"/>
+      <point x="515" y="-171"/>
+      <point x="355" y="-171" type="curve" smooth="yes"/>
+      <point x="170" y="-171"/>
+      <point x="128" y="-82"/>
+      <point x="128" y="52" type="curve" smooth="yes"/>
+      <point x="128" y="86"/>
+      <point x="131" y="115"/>
+      <point x="136" y="151" type="curve"/>
+      <point x="72" y="162" type="line"/>
+      <point x="57" y="111"/>
+      <point x="51" y="63"/>
+      <point x="51" y="14" type="curve" smooth="yes"/>
+      <point x="51" y="-174"/>
+      <point x="159" y="-264"/>
+      <point x="353" y="-264" type="curve" smooth="yes"/>
+      <point x="561" y="-264"/>
+      <point x="658" y="-162"/>
+      <point x="658" y="58" type="curve" smooth="yes"/>
+      <point x="658" y="692" type="line"/>
+      <point x="580" y="717" type="line"/>
+    </contour>
+    <contour>
+      <point x="762" y="0" type="line"/>
+      <point x="781" y="0"/>
+      <point x="784" y="19"/>
+      <point x="784" y="47" type="curve" smooth="yes"/>
+      <point x="784" y="76"/>
+      <point x="781" y="93"/>
+      <point x="762" y="93" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

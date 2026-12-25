@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t-caron" format="2">
+  <advance width="359"/>
+  <anchor x="267" y="510" name="_topright"/>
+  <outline>
+    <contour>
+      <point x="270" y="574" type="line"/>
+      <point x="331" y="574" type="line"/>
+      <point x="355" y="716" type="line"/>
+      <point x="270" y="716" type="line"/>
+    </contour>
+  </outline>
+</glyph>

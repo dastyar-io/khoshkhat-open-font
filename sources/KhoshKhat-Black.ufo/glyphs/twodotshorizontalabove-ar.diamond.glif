@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotshorizontalabove-ar.diamond" format="2">
+  <outline>
+    <contour>
+      <point x="234" y="490" type="line"/>
+      <point x="322" y="578" type="line"/>
+      <point x="234" y="665" type="line"/>
+      <point x="147" y="578" type="line"/>
+    </contour>
+    <contour>
+      <point x="45" y="490" type="line"/>
+      <point x="133" y="578" type="line"/>
+      <point x="45" y="665" type="line"/>
+      <point x="-42" y="578" type="line"/>
+    </contour>
+  </outline>
+</glyph>

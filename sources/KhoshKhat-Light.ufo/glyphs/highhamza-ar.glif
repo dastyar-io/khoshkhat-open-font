@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="highhamza-ar" format="2">
+  <advance width="491"/>
+  <unicode hex="0674"/>
+  <outline>
+    <contour>
+      <point x="295" y="256" type="curve"/>
+      <point x="280" y="328" type="line"/>
+      <point x="190" y="322"/>
+      <point x="149" y="350"/>
+      <point x="149" y="407" type="curve" smooth="yes"/>
+      <point x="149" y="460"/>
+      <point x="182" y="487"/>
+      <point x="258" y="487" type="curve" smooth="yes"/>
+      <point x="294" y="487"/>
+      <point x="346" y="480"/>
+      <point x="397" y="469" type="curve"/>
+      <point x="421" y="531" type="line"/>
+      <point x="391" y="550"/>
+      <point x="314" y="565"/>
+      <point x="256" y="565" type="curve" smooth="yes"/>
+      <point x="142" y="565"/>
+      <point x="73" y="506"/>
+      <point x="73" y="402" type="curve" smooth="yes"/>
+      <point x="73" y="299"/>
+      <point x="148" y="247"/>
+    </contour>
+    <contour>
+      <point x="42" y="247" type="line"/>
+      <point x="186" y="247"/>
+      <point x="336" y="249"/>
+      <point x="450" y="266" type="curve"/>
+      <point x="438" y="343" type="line"/>
+      <point x="349" y="330"/>
+      <point x="233" y="325"/>
+      <point x="42" y="325" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hamza-ar" format="2">
+  <advance width="525"/>
+  <unicode hex="0621"/>
+  <outline>
+    <contour>
+      <point x="324" y="54" type="curve"/>
+      <point x="330" y="161" type="line"/>
+      <point x="244" y="153"/>
+      <point x="205" y="171"/>
+      <point x="205" y="211" type="curve" smooth="yes"/>
+      <point x="205" y="244"/>
+      <point x="231" y="261"/>
+      <point x="305" y="261" type="curve" smooth="yes"/>
+      <point x="344" y="261"/>
+      <point x="388" y="256"/>
+      <point x="431" y="247" type="curve"/>
+      <point x="466" y="361" type="line"/>
+      <point x="400" y="395"/>
+      <point x="345" y="414"/>
+      <point x="277" y="414" type="curve" smooth="yes"/>
+      <point x="146" y="414"/>
+      <point x="66" y="346"/>
+      <point x="66" y="232" type="curve" smooth="yes"/>
+      <point x="66" y="95"/>
+      <point x="173" y="39"/>
+    </contour>
+    <contour>
+      <point x="24" y="0" type="line"/>
+      <point x="204" y="0"/>
+      <point x="354" y="2"/>
+      <point x="502" y="26" type="curve"/>
+      <point x="482" y="176" type="line"/>
+      <point x="374" y="159"/>
+      <point x="273" y="153"/>
+      <point x="24" y="153" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsupbelow-ar.bar" format="2">
+  <outline>
+    <contour>
+      <point x="-1" y="-314" type="line"/>
+      <point x="194" y="-314" type="line"/>
+      <point x="194" y="-234" type="line"/>
+      <point x="-1" y="-234" type="line"/>
+    </contour>
+    <contour>
+      <point x="53" y="-198" type="line"/>
+      <point x="142" y="-198" type="line"/>
+      <point x="142" y="-118" type="line"/>
+      <point x="53" y="-118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

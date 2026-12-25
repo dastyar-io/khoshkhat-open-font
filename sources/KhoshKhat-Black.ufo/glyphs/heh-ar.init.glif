@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heh-ar.init" format="2">
+  <advance width="773"/>
+  <outline>
+    <contour>
+      <point x="456" y="-14" type="curve" smooth="yes"/>
+      <point x="643" y="-14"/>
+      <point x="727" y="60"/>
+      <point x="727" y="192" type="curve" smooth="yes"/>
+      <point x="727" y="398"/>
+      <point x="520" y="505"/>
+      <point x="197" y="604" type="curve"/>
+      <point x="123" y="494" type="line"/>
+      <point x="463" y="364"/>
+      <point x="599" y="275"/>
+      <point x="599" y="188" type="curve" smooth="yes"/>
+      <point x="599" y="135"/>
+      <point x="546" y="125"/>
+      <point x="490" y="125" type="curve" smooth="yes"/>
+      <point x="354" y="125"/>
+      <point x="164" y="199"/>
+      <point x="164" y="298" type="curve" smooth="yes"/>
+      <point x="164" y="352"/>
+      <point x="221" y="399"/>
+      <point x="272" y="399" type="curve" smooth="yes"/>
+      <point x="334" y="399"/>
+      <point x="363" y="333"/>
+      <point x="363" y="288" type="curve" smooth="yes"/>
+      <point x="363" y="182"/>
+      <point x="191" y="153"/>
+      <point x="0" y="153" type="curve"/>
+      <point x="0" y="0" type="line"/>
+      <point x="304" y="0"/>
+      <point x="478" y="88"/>
+      <point x="478" y="334" type="curve" smooth="yes"/>
+      <point x="478" y="457"/>
+      <point x="437" y="551"/>
+      <point x="312" y="551" type="curve" smooth="yes"/>
+      <point x="166" y="551"/>
+      <point x="56" y="415"/>
+      <point x="56" y="254" type="curve" smooth="yes"/>
+      <point x="56" y="22"/>
+      <point x="295" y="-14"/>
+    </contour>
+    <contour>
+      <point x="0" y="0" type="curve"/>
+      <point x="0" y="153" type="line"/>
+      <point x="-17" y="153"/>
+      <point x="-22" y="124"/>
+      <point x="-22" y="78" type="curve" smooth="yes"/>
+      <point x="-22" y="32"/>
+      <point x="-17" y="0"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourdotsbelow-ar.diamond" format="2">
+  <outline>
+    <contour>
+      <point x="158" y="-351" type="line"/>
+      <point x="219" y="-290" type="line"/>
+      <point x="158" y="-230" type="line"/>
+      <point x="98" y="-290" type="line"/>
+    </contour>
+    <contour>
+      <point x="35" y="-351" type="line"/>
+      <point x="95" y="-290" type="line"/>
+      <point x="35" y="-230" type="line"/>
+      <point x="-26" y="-290" type="line"/>
+    </contour>
+    <contour>
+      <point x="158" y="-219" type="line"/>
+      <point x="219" y="-158" type="line"/>
+      <point x="158" y="-98" type="line"/>
+      <point x="98" y="-158" type="line"/>
+    </contour>
+    <contour>
+      <point x="35" y="-219" type="line"/>
+      <point x="95" y="-158" type="line"/>
+      <point x="35" y="-98" type="line"/>
+      <point x="-26" y="-158" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="meembelow-ar" format="2">
+  <unicode hex="06ED"/>
+  <outline>
+    <contour>
+      <point x="10" y="-384" type="curve"/>
+      <point x="50" y="-384" type="line"/>
+      <point x="45" y="-344"/>
+      <point x="39" y="-294"/>
+      <point x="39" y="-278" type="curve" smooth="yes"/>
+      <point x="39" y="-264"/>
+      <point x="46" y="-256"/>
+      <point x="57" y="-256" type="curve" smooth="yes"/>
+      <point x="110" y="-256" type="line" smooth="yes"/>
+      <point x="148" y="-256"/>
+      <point x="174" y="-230"/>
+      <point x="174" y="-190" type="curve" smooth="yes"/>
+      <point x="174" y="-148"/>
+      <point x="147" y="-112"/>
+      <point x="104" y="-112" type="curve" smooth="yes"/>
+      <point x="59" y="-112"/>
+      <point x="27" y="-149"/>
+      <point x="27" y="-195" type="curve" smooth="yes"/>
+      <point x="27" y="-210"/>
+      <point x="31" y="-225"/>
+      <point x="38" y="-238" type="curve"/>
+      <point x="68" y="-236" type="line"/>
+      <point x="63" y="-223"/>
+      <point x="60" y="-207"/>
+      <point x="60" y="-196" type="curve" smooth="yes"/>
+      <point x="60" y="-169"/>
+      <point x="78" y="-152"/>
+      <point x="104" y="-152" type="curve" smooth="yes"/>
+      <point x="126" y="-152"/>
+      <point x="141" y="-167"/>
+      <point x="141" y="-189" type="curve" smooth="yes"/>
+      <point x="141" y="-207"/>
+      <point x="131" y="-215"/>
+      <point x="111" y="-215" type="curve" smooth="yes"/>
+      <point x="59" y="-215" type="line" smooth="yes"/>
+      <point x="23" y="-215"/>
+      <point x="0" y="-245"/>
+      <point x="0" y="-283" type="curve" smooth="yes"/>
+      <point x="0" y="-298"/>
+      <point x="5" y="-345"/>
+    </contour>
+  </outline>
+</glyph>

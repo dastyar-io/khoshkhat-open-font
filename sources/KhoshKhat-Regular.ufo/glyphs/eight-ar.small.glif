@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eight-ar.small" format="2">
+  <outline>
+    <contour>
+      <point x="171" y="427" type="line"/>
+      <point x="137" y="299"/>
+      <point x="86" y="131"/>
+      <point x="39" y="9" type="curve"/>
+      <point x="108" y="1" type="line"/>
+      <point x="144" y="102"/>
+      <point x="186" y="254"/>
+      <point x="220" y="378" type="curve"/>
+      <point x="206" y="378" type="line"/>
+      <point x="240" y="254"/>
+      <point x="281" y="102"/>
+      <point x="317" y="0" type="curve"/>
+      <point x="386" y="9" type="line"/>
+      <point x="340" y="131"/>
+      <point x="289" y="299"/>
+      <point x="255" y="427" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsdownabove-ar.diamond" format="2">
+  <outline>
+    <contour>
+      <point x="158" y="618" type="line"/>
+      <point x="219" y="679" type="line"/>
+      <point x="158" y="739" type="line"/>
+      <point x="98" y="679" type="line"/>
+    </contour>
+    <contour>
+      <point x="35" y="618" type="line"/>
+      <point x="95" y="679" type="line"/>
+      <point x="35" y="739" type="line"/>
+      <point x="-26" y="679" type="line"/>
+    </contour>
+    <contour>
+      <point x="97" y="498" type="line"/>
+      <point x="158" y="558" type="line"/>
+      <point x="97" y="619" type="line"/>
+      <point x="37" y="558" type="line"/>
+    </contour>
+  </outline>
+</glyph>

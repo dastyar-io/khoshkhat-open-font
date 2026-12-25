@@ -1,0 +1,13 @@
+<!doctype html><html lang="fa" dir="rtl"><head>{{head}}<title>پوسترساز، خوشخط</title><meta name="description" content="کلمه‌ای بنویسید و پوسترش را با فرمت SVG یا PNG بگیرید.">
+<style>
+main{display:grid;grid-template-columns:minmax(300px,400px) minmax(0,1fr);gap:var(--dot) calc(var(--dot)*2);align-items:start}
+h1{font-size:clamp(40px,5vw,72px)!important}.ctl{display:grid;gap:16px}.ctl>div>span{display:block;font-weight:600;font-size:16px}
+#view{display:grid;place-items:center;background:#e9ebef;height:min(84svh,900px);padding:24px;position:sticky;top:12px;container-type:size}#view svg{display:block;width:min(100cqw,100cqh*var(--r));height:auto;box-shadow:0 10px 40px #14161c30}
+.row{display:flex;gap:10px;flex-wrap:wrap}.pal button{width:46px;height:46px;padding:0;border-width:2px;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%)!important}.pal button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}.pal.seg{gap:9px}.pal button{margin:0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#view{position:static;height:64svh;order:-1}h1{display:none}}
+</style></head><body>{{nav}}<main id="main" class="wrap page"><div class="ctl"><h1>پوسترساز</h1>
+<div><label for="txt">متن</label><textarea id="txt" rows="2" maxlength="60">سه نقطه</textarea></div>
+<div><span>چیدمان</span><div id="lay"></div></div><div><span>شکل نقطه</span><div id="sty"></div></div><div><span>رنگ</span><div id="pal" class="pal"></div></div><div><span>اندازه</span><div id="fmt"></div></div>
+<label>وزن <input type="range" id="w" min="300" max="900" value="900"></label>
+<div class="row"><button id="luck" type="button">شانسی</button><button id="svg" type="button">گرفتن SVG</button><button id="png" class="fill" type="button">گرفتن PNG</button></div></div>
+<div id="view" role="img" aria-label="پیش‌نمایش پوستر">در حال خواندن قلم…</div></main>{{foot}}<script type="module" src="js/poster.js"></script></body></html>

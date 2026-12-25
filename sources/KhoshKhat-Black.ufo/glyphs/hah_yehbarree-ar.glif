@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hah_yehbarree-ar" format="2">
+  <advance width="1346"/>
+  <outline>
+    <contour>
+      <point x="710" y="0" type="curve" smooth="yes"/>
+      <point x="957" y="0"/>
+      <point x="1135" y="9"/>
+      <point x="1299" y="32" type="curve"/>
+      <point x="1299" y="161" type="line"/>
+      <point x="1123" y="154"/>
+      <point x="871" y="153"/>
+      <point x="735" y="153" type="curve" smooth="yes"/>
+      <point x="307" y="153"/>
+      <point x="185" y="168"/>
+      <point x="185" y="206" type="curve" smooth="yes"/>
+      <point x="185" y="269"/>
+      <point x="540" y="331"/>
+      <point x="804" y="461" type="curve"/>
+      <point x="726" y="527" type="line"/>
+      <point x="458" y="402"/>
+      <point x="46" y="383"/>
+      <point x="46" y="169" type="curve" smooth="yes"/>
+      <point x="46" y="39"/>
+      <point x="172" y="0"/>
+    </contour>
+    <contour>
+      <point x="804" y="461" type="curve"/>
+      <point x="804" y="583" type="line"/>
+      <point x="675" y="583"/>
+      <point x="585" y="599"/>
+      <point x="491" y="611" type="curve" smooth="yes"/>
+      <point x="423" y="620"/>
+      <point x="369" y="628"/>
+      <point x="315" y="628" type="curve" smooth="yes"/>
+      <point x="200" y="628"/>
+      <point x="147" y="599"/>
+      <point x="120" y="455" type="curve"/>
+      <point x="229" y="455" type="line"/>
+      <point x="252" y="515"/>
+      <point x="268" y="516"/>
+      <point x="307" y="516" type="curve" smooth="yes"/>
+      <point x="344" y="516"/>
+      <point x="368" y="513"/>
+      <point x="450" y="499" type="curve" smooth="yes"/>
+      <point x="563" y="480"/>
+      <point x="657" y="461"/>
+    </contour>
+  </outline>
+</glyph>

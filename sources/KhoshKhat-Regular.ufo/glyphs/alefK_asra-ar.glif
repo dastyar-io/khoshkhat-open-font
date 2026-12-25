@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefKasra-ar" format="2">
+  <advance width="262"/>
+  <unicode hex="0874"/>
+  <outline>
+    <contour>
+      <point x="29" y="-29" type="line"/>
+      <point x="230" y="15" type="line"/>
+      <point x="230" y="62" type="line"/>
+      <point x="29" y="18" type="line"/>
+    </contour>
+    <contour>
+      <point x="92" y="718" type="line"/>
+      <point x="92" y="0" type="line"/>
+      <point x="159" y="0" type="line"/>
+      <point x="167" y="38"/>
+      <point x="170" y="111"/>
+      <point x="170" y="246" type="curve" smooth="yes"/>
+      <point x="170" y="693" type="line"/>
+    </contour>
+  </outline>
+</glyph>

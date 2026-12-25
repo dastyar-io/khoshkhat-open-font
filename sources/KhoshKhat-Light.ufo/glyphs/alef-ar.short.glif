@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alef-ar.short" format="2">
+  <advance width="258"/>
+  <outline>
+    <contour>
+      <point x="96" y="0" type="line"/>
+      <point x="153" y="0" type="line"/>
+      <point x="160" y="29"/>
+      <point x="162" y="85"/>
+      <point x="162" y="189" type="curve"/>
+      <point x="162" y="604" type="line"/>
+      <point x="96" y="625" type="line"/>
+    </contour>
+  </outline>
+</glyph>

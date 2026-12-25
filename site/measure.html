@@ -1,0 +1,13 @@
+<!doctype html><html lang="fa" dir="rtl"><head>{{head}}<title>نقطه‌سنج، خوشخط</title><meta name="description" content="اندازه‌ی هر حرف قلم خوشخط، به روش خوشنویس‌ها: با نقطه.">
+<style>
+.lab{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:var(--dot) calc(var(--dot)*2);align-items:center;margin-top:var(--dot)}
+#stage{width:100%;height:min(74svh,760px);background:var(--saffron);display:block}
+.say{font-size:clamp(26px,3vw,40px);font-weight:800;line-height:1.75}.say b{color:var(--red)}
+.side{display:grid;gap:18px;justify-items:start}#keys{display:flex;flex-wrap:wrap;gap:0}#keys button{width:46px;padding:0;font-size:22px;margin:0 0 -2px -2px}
+#row{display:flex;align-items:end;justify-content:space-between;gap:8px;margin-block:var(--dot);overflow-x:auto}#row figure{margin:0;text-align:center;font-size:16px;flex:1 0 96px}#row svg{height:min(46vw,380px);width:100%}
+h2{margin-top:calc(var(--dot)*3)}@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}#stage{height:56svh}}
+</style></head><body>{{nav}}<main id="main" class="wrap page"><h1>نقطه‌سنج</h1><p>خوشنویس نوک قلم را روی کاغذ می‌گذارد و بلندی و پهنای حرف را نقطه به نقطه می‌شمارد. اینجا هر حرف خوشخط با نقطه‌ی لوزی خودش اندازه گرفته می‌شود.</p>
+<div class="lab"><svg id="stage" role="img" aria-labelledby="say"></svg><div class="side"><p class="say" id="say" aria-live="polite">در حال خواندن قلم…</p>
+<div id="keys" role="group" aria-label="حرف"></div><label>وزن <input type="range" id="w" min="300" max="900" value="500"> <output id="wo">۵۰۰</output></label></div></div>
+<h2>قد الف در هفت وزن</h2><p>نقطه با وزن قلم بزرگ می‌شود، ولی الف تقریباً همان‌قدر می‌ماند. برای همین الف سنگین با نقطه‌ی کمتری پر می‌شود.</p><div id="row"></div></main>{{foot}}
+<script type="module" src="js/measure.js"></script></body></html>
